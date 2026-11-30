@@ -145,13 +145,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "3187fad822221523e6f592197f84": {
-      "checked_at": "2026-11-30T07:25:03.823653+00:00",
-      "run_id": "46372650154",
+      "checked_at": "2026-11-30T19:14:34.016902+00:00",
+      "run_id": "46491922242",
       "result": {
         "status": "success",
-        "found": 7,
-        "inserted": 0,
-        "message": "1 page(s), 7 unique item(s); unknown_dates=7"
+        "found": 8,
+        "inserted": 1,
+        "message": "1 page(s), 8 unique item(s); unknown_dates=8"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -434,8 +434,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "772e3af9bb4db92095756ce4d940": {
-      "checked_at": "2026-11-30T07:25:03.823653+00:00",
-      "run_id": "46372650154",
+      "checked_at": "2026-11-30T19:14:34.016902+00:00",
+      "run_id": "46491922242",
       "result": {
         "status": "success",
         "found": 100,
@@ -554,8 +554,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "050884e1881fdd777f12cc9cb14e": {
-      "checked_at": "2026-11-30T07:03:28.392828+00:00",
-      "run_id": "46370114419",
+      "checked_at": "2026-11-30T19:14:34.016902+00:00",
+      "run_id": "46491922242",
       "result": {
         "status": "success",
         "found": 4,
@@ -1454,13 +1454,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "9ac0bd99916b794c2381b0dc4583": {
-      "checked_at": "2026-11-30T07:03:28.392828+00:00",
-      "run_id": "46370114419",
+      "checked_at": "2026-11-30T19:14:34.016902+00:00",
+      "run_id": "46491922242",
       "result": {
-        "status": "success",
-        "found": 23,
-        "inserted": 1,
-        "message": "1 page(s), 23 unique item(s)"
+        "status": "error",
+        "found": 0,
+        "inserted": 0,
+        "message": "No valid items extracted; existing RSS was preserved"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -1862,8 +1862,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1fb675c7150057b0f6a08733bf33": {
-      "checked_at": "2026-11-30T07:25:03.823653+00:00",
-      "run_id": "46372650154",
+      "checked_at": "2026-11-30T19:14:34.016902+00:00",
+      "run_id": "46491922242",
       "result": {
         "status": "success",
         "found": 16,
