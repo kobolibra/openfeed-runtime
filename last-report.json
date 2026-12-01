@@ -3,55 +3,70 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "eab7c97f85c7acad581b4df1a474",
-    "aa79d80f04758b239618ca451c3d",
-    "ecbecdfc89c70e22710fef16c8f2",
-    "3a5915df96d8f9e31c307348f558"
+    "d1beae3498463bcfe85cc730c54e",
+    "f1d1dcc47c44790edd8d92ce14c5",
+    "4401a5b18d5dd07acc8ee80b9a65",
+    "d16e70f789387258e7baf6d59226",
+    "44ce86be10e4f2dafe8b6ee1e56f",
+    "db5c13189d63d70687632e3589ae"
   ],
   "results": [
     {
-      "id": "eab7c97f85c7acad581b4df1a474",
+      "id": "d1beae3498463bcfe85cc730c54e",
       "result": {
         "status": "success",
-        "found": 100,
-        "inserted": 3,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+        "found": 0,
+        "inserted": 0,
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
     },
     {
-      "id": "aa79d80f04758b239618ca451c3d",
+      "id": "f1d1dcc47c44790edd8d92ce14c5",
       "result": {
         "status": "error",
         "found": 0,
         "inserted": 0,
-        "message": "No valid items extracted; existing RSS was preserved"
+        "message": "Upstream HTTP 403"
       }
     },
     {
-      "id": "ecbecdfc89c70e22710fef16c8f2",
+      "id": "4401a5b18d5dd07acc8ee80b9a65",
       "result": {
         "status": "success",
-        "found": 10,
+        "found": 72,
         "inserted": 0,
-        "message": "1 page(s), 10 unique item(s); unknown_dates=10"
+        "message": "1 page(s), 72 unique item(s)"
       }
     },
     {
-      "id": "3a5915df96d8f9e31c307348f558",
+      "id": "d16e70f789387258e7baf6d59226",
       "result": {
         "status": "success",
-        "found": 3,
+        "found": 19,
         "inserted": 0,
-        "message": "1 page(s), 3 unique item(s)"
+        "message": "1 page(s), 19 unique item(s)"
+      }
+    },
+    {
+      "id": "44ce86be10e4f2dafe8b6ee1e56f",
+      "result": {
+        "status": "success",
+        "found": 9,
+        "inserted": 0,
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
+      }
+    },
+    {
+      "id": "db5c13189d63d70687632e3589ae",
+      "result": {
+        "status": "success",
+        "found": 16,
+        "inserted": 0,
+        "message": "1 page(s), 16 unique item(s); unknown_dates=16"
       }
     }
   ],
-  "deferred": [
-    {
-      "id": "d1beae3498463bcfe85cc730c54e",
-      "reason": "domain_start_gap"
-    }
-  ],
+  "deferred": [],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -65,7 +80,7 @@
     },
     {
       "id": "f1d1dcc47c44790edd8d92ce14c5",
-      "next_run": "2026-12-01T17:32:37+00:00",
+      "next_run": "2026-12-02T05:32:37+00:00",
       "schedule_phase_seconds": 19957
     },
     {
@@ -130,7 +145,7 @@
     },
     {
       "id": "d1beae3498463bcfe85cc730c54e",
-      "next_run": "2026-12-01T17:24:12+00:00",
+      "next_run": "2026-12-02T05:24:12+00:00",
       "schedule_phase_seconds": 19452
     },
     {
@@ -190,7 +205,7 @@
     },
     {
       "id": "44ce86be10e4f2dafe8b6ee1e56f",
-      "next_run": "2026-12-01T17:49:28+00:00",
+      "next_run": "2026-12-02T05:49:28+00:00",
       "schedule_phase_seconds": 20968
     },
     {
@@ -540,7 +555,7 @@
     },
     {
       "id": "d16e70f789387258e7baf6d59226",
-      "next_run": "2026-12-01T17:45:15+00:00",
+      "next_run": "2026-12-02T05:45:15+00:00",
       "schedule_phase_seconds": 20715
     },
     {
@@ -555,7 +570,7 @@
     },
     {
       "id": "4401a5b18d5dd07acc8ee80b9a65",
-      "next_run": "2026-12-01T17:41:03+00:00",
+      "next_run": "2026-12-02T05:41:03+00:00",
       "schedule_phase_seconds": 20463
     },
     {
@@ -625,7 +640,7 @@
     },
     {
       "id": "db5c13189d63d70687632e3589ae",
-      "next_run": "2026-12-01T17:36:50+00:00",
+      "next_run": "2026-12-02T05:36:50+00:00",
       "schedule_phase_seconds": 20210
     },
     {
@@ -906,8 +921,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 181.787,
+  "elapsed_seconds": 301.902,
   "input_db_unchanged": true,
-  "input_sha256": "6d1b2a98dafd5534db1f895e7301094ea9b10229d6ceb901527fdf64caf19461",
-  "shadow_sha256": "38f861b4dbabec175345c1e48e86271eb64a8fd05ebc3de69f4b04b3934a5eef"
+  "input_sha256": "f7a19506cdf08c43949cac8820e0d1c44d172f16bccbd42fac73557431958611",
+  "shadow_sha256": "2020ad2d2aa7c8211dfa552712d61208731a1b9a8628720bf2bfcdfc772474c6"
 }
