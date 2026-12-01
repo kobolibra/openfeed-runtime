@@ -710,8 +710,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "76cef2b248308d8c8948ac4dce42": {
-      "checked_at": "2026-12-01T06:24:32.479251+00:00",
-      "run_id": "46589438364",
+      "checked_at": "2026-12-01T18:16:28.583122+00:00",
+      "run_id": "46711662860",
       "result": {
         "status": "success",
         "found": 13,
@@ -1358,13 +1358,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a25bcacb9970573fe3b6e1f4a17f": {
-      "checked_at": "2026-12-01T06:24:32.479251+00:00",
-      "run_id": "46589438364",
+      "checked_at": "2026-12-01T18:16:28.583122+00:00",
+      "run_id": "46711662860",
       "result": {
         "status": "success",
-        "found": 5,
+        "found": 4,
         "inserted": 0,
-        "message": "1 page(s), 5 unique item(s); unknown_dates=5"
+        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -1394,8 +1394,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "5d0fcb5517e78d2e0d9d3da9ac8b": {
-      "checked_at": "2026-12-01T06:04:14.562350+00:00",
-      "run_id": "46586872116",
+      "checked_at": "2026-12-01T18:16:28.583122+00:00",
+      "run_id": "46711662860",
       "result": {
         "status": "success",
         "found": 6,
@@ -2006,8 +2006,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "04c2f975d0d8a7a8cacd1110cedf": {
-      "checked_at": "2026-12-01T06:24:32.479251+00:00",
-      "run_id": "46589438364",
+      "checked_at": "2026-12-01T18:16:28.583122+00:00",
+      "run_id": "46711662860",
       "result": {
         "status": "success",
         "found": 4,
