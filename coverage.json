@@ -746,8 +746,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1281f3238ff3691e5ab36d49b5af": {
-      "checked_at": "2026-12-01T00:18:03.232475+00:00",
-      "run_id": "46543364038",
+      "checked_at": "2026-12-01T12:09:01.029120+00:00",
+      "run_id": "46642499538",
       "result": {
         "status": "success",
         "found": 30,
@@ -1178,8 +1178,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cfc9ad34ec3112b741ae80f567a6": {
-      "checked_at": "2026-11-30T23:58:49.992601+00:00",
-      "run_id": "46540480083",
+      "checked_at": "2026-12-01T12:09:01.029120+00:00",
+      "run_id": "46642499538",
       "result": {
         "status": "success",
         "found": 0,
@@ -1334,8 +1334,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "3ab48d8d725c91abcc3f423217b6": {
-      "checked_at": "2026-12-01T00:18:03.232475+00:00",
-      "run_id": "46543364038",
+      "checked_at": "2026-12-01T12:09:01.029120+00:00",
+      "run_id": "46642499538",
       "result": {
         "status": "success",
         "found": 100,
@@ -1406,8 +1406,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "34a75f7c670dc6110f22df3cb6c2": {
-      "checked_at": "2026-12-01T00:18:03.232475+00:00",
-      "run_id": "46543364038",
+      "checked_at": "2026-12-01T12:09:01.029120+00:00",
+      "run_id": "46642499538",
       "result": {
         "status": "success",
         "found": 1,
@@ -1826,12 +1826,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "e6ded12656af1d9314e2ff76a8a1": {
-      "checked_at": "2026-11-30T23:58:49.992601+00:00",
-      "run_id": "46540480083",
+      "checked_at": "2026-12-01T12:09:01.029120+00:00",
+      "run_id": "46642499538",
       "result": {
         "status": "success",
         "found": 40,
-        "inserted": 1,
+        "inserted": 0,
         "message": "1 page(s), 40 unique item(s); unknown_dates=40"
       },
       "identity_preserved": true,
