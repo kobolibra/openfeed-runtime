@@ -3,56 +3,56 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "8e2712e008f356d7e3910ce3657b",
-    "ce1637cba6137211a97fcfad09a3",
-    "0165c6d38fff556f2d380c733ca7",
-    "61c77731a1719d9870623118e92f",
-    "32e834db8257908a0c3a65af6380"
+    "b97f9d5949fbf6bfca0598bb6d24",
+    "6331d34fefc82a4878f20374e167",
+    "9ba09558fb3b7fdf34768dfeecbb",
+    "f6bab3047fb0d17ce44759aebc23",
+    "139a43ef9fbf25faac5eb96b0dea"
   ],
   "results": [
     {
-      "id": "8e2712e008f356d7e3910ce3657b",
+      "id": "b97f9d5949fbf6bfca0598bb6d24",
       "result": {
         "status": "success",
+        "found": 2,
+        "inserted": 0,
+        "message": "1 page(s), 2 unique item(s); unknown_dates=2"
+      }
+    },
+    {
+      "id": "6331d34fefc82a4878f20374e167",
+      "result": {
+        "status": "success",
+        "found": 4,
+        "inserted": 0,
+        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
+      }
+    },
+    {
+      "id": "9ba09558fb3b7fdf34768dfeecbb",
+      "result": {
+        "status": "error",
         "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
+        "message": "No valid items extracted; existing RSS was preserved"
       }
     },
     {
-      "id": "ce1637cba6137211a97fcfad09a3",
+      "id": "f6bab3047fb0d17ce44759aebc23",
       "result": {
         "status": "success",
-        "found": 64,
-        "inserted": 0,
-        "message": "1 page(s), 64 unique item(s); unknown_dates=64"
+        "found": 15,
+        "inserted": 1,
+        "message": "1 page(s), 15 unique item(s); unknown_dates=15"
       }
     },
     {
-      "id": "0165c6d38fff556f2d380c733ca7",
+      "id": "139a43ef9fbf25faac5eb96b0dea",
       "result": {
         "status": "success",
-        "found": 1,
+        "found": 9,
         "inserted": 0,
-        "message": "1 page(s), 1 unique item(s)"
-      }
-    },
-    {
-      "id": "61c77731a1719d9870623118e92f",
-      "result": {
-        "status": "success",
-        "found": 8,
-        "inserted": 0,
-        "message": "1 page(s), 8 unique item(s)"
-      }
-    },
-    {
-      "id": "32e834db8257908a0c3a65af6380",
-      "result": {
-        "status": "success",
-        "found": 18,
-        "inserted": 0,
-        "message": "1 page(s), 18 unique item(s); unknown_dates=18"
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
       }
     }
   ],
@@ -180,7 +180,7 @@
     },
     {
       "id": "9ba09558fb3b7fdf34768dfeecbb",
-      "next_run": "2026-12-02T20:46:18+00:00",
+      "next_run": "2026-12-03T08:46:18+00:00",
       "schedule_phase_seconds": 31578
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "id": "6331d34fefc82a4878f20374e167",
-      "next_run": "2026-12-02T20:42:06+00:00",
+      "next_run": "2026-12-03T08:42:06+00:00",
       "schedule_phase_seconds": 31326
     },
     {
@@ -440,7 +440,7 @@
     },
     {
       "id": "b97f9d5949fbf6bfca0598bb6d24",
-      "next_run": "2026-12-02T20:37:53+00:00",
+      "next_run": "2026-12-03T08:37:53+00:00",
       "schedule_phase_seconds": 31073
     },
     {
@@ -715,7 +715,7 @@
     },
     {
       "id": "f6bab3047fb0d17ce44759aebc23",
-      "next_run": "2026-12-02T20:50:31+00:00",
+      "next_run": "2026-12-03T08:50:31+00:00",
       "schedule_phase_seconds": 31831
     },
     {
@@ -830,7 +830,7 @@
     },
     {
       "id": "139a43ef9fbf25faac5eb96b0dea",
-      "next_run": "2026-12-02T20:54:44+00:00",
+      "next_run": "2026-12-03T08:54:44+00:00",
       "schedule_phase_seconds": 32084
     },
     {
@@ -911,8 +911,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.2,
+  "elapsed_seconds": 241.379,
   "input_db_unchanged": true,
-  "input_sha256": "df23cd7246f47568d17ad0fdd23c91e0f70eaf892d99fdf192d0de62852ec493",
-  "shadow_sha256": "2c01811e29d22d1f16546c13d540ae7b7dbb183d95c83a44031d2d8de2b1d2ca"
+  "input_sha256": "2c01811e29d22d1f16546c13d540ae7b7dbb183d95c83a44031d2d8de2b1d2ca",
+  "shadow_sha256": "f317d3e5ba68af3c104b126134978734ef5f3166bc7ddea35ed90dbbf66ba05c"
 }
