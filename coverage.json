@@ -745,8 +745,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1281f3238ff3691e5ab36d49b5af": {
-      "checked_at": "2026-12-02T00:01:37.772550+00:00",
-      "run_id": "46774329437",
+      "checked_at": "2026-12-02T12:11:11.694729+00:00",
+      "run_id": "46877776185",
       "result": {
         "status": "success",
         "found": 30,
@@ -1177,8 +1177,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cfc9ad34ec3112b741ae80f567a6": {
-      "checked_at": "2026-12-02T00:01:37.772550+00:00",
-      "run_id": "46774329437",
+      "checked_at": "2026-12-02T12:11:11.694729+00:00",
+      "run_id": "46877776185",
       "result": {
         "status": "success",
         "found": 0,
@@ -1333,8 +1333,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "3ab48d8d725c91abcc3f423217b6": {
-      "checked_at": "2026-12-02T00:20:57.658038+00:00",
-      "run_id": "46777378826",
+      "checked_at": "2026-12-02T12:11:11.694729+00:00",
+      "run_id": "46877776185",
       "result": {
         "status": "success",
         "found": 100,
@@ -1405,8 +1405,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "34a75f7c670dc6110f22df3cb6c2": {
-      "checked_at": "2026-12-02T00:20:57.658038+00:00",
-      "run_id": "46777378826",
+      "checked_at": "2026-12-02T12:11:11.694729+00:00",
+      "run_id": "46877776185",
       "result": {
         "status": "success",
         "found": 1,
@@ -1825,13 +1825,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "e6ded12656af1d9314e2ff76a8a1": {
-      "checked_at": "2026-12-02T00:01:37.772550+00:00",
-      "run_id": "46774329437",
+      "checked_at": "2026-12-02T12:11:11.694729+00:00",
+      "run_id": "46877776185",
       "result": {
         "status": "success",
-        "found": 40,
+        "found": 39,
         "inserted": 0,
-        "message": "1 page(s), 40 unique item(s); unknown_dates=40"
+        "message": "1 page(s), 39 unique item(s); unknown_dates=39"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
