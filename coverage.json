@@ -97,8 +97,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "aaaa6fe16f2220d3446b7e2401a0": {
-      "checked_at": "2026-12-02T03:02:21.676717+00:00",
-      "run_id": "46799078947",
+      "checked_at": "2026-12-02T15:14:59.920884+00:00",
+      "run_id": "46911071315",
       "result": {
         "status": "success",
         "found": 14,
@@ -217,12 +217,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "9de058f25996c675723754e58c24": {
-      "checked_at": "2026-12-02T03:24:38.095127+00:00",
-      "run_id": "46801632303",
+      "checked_at": "2026-12-02T15:14:59.920884+00:00",
+      "run_id": "46911071315",
       "result": {
         "status": "success",
         "found": 15,
-        "inserted": 2,
+        "inserted": 5,
         "message": "1 page(s), 15 unique item(s)"
       },
       "identity_preserved": true,
@@ -289,8 +289,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "36a875f2330c7b86f1bab851a010": {
-      "checked_at": "2026-12-02T03:24:38.095127+00:00",
-      "run_id": "46801632303",
+      "checked_at": "2026-12-02T15:14:59.920884+00:00",
+      "run_id": "46911071315",
       "result": {
         "status": "success",
         "found": 18,
@@ -1081,8 +1081,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "d4195c70b086e1a849e1266295e5": {
-      "checked_at": "2026-12-02T03:24:38.095127+00:00",
-      "run_id": "46801632303",
+      "checked_at": "2026-12-02T15:14:59.920884+00:00",
+      "run_id": "46911071315",
       "result": {
         "status": "success",
         "found": 25,
@@ -1093,12 +1093,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1ff79b2b49af40183397003d1e6a": {
-      "checked_at": "2026-12-02T03:02:21.676717+00:00",
-      "run_id": "46799078947",
+      "checked_at": "2026-12-02T15:14:59.920884+00:00",
+      "run_id": "46911071315",
       "result": {
         "status": "success",
         "found": 30,
-        "inserted": 0,
+        "inserted": 2,
         "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       },
       "identity_preserved": true,
