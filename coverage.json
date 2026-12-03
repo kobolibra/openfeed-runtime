@@ -133,8 +133,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "481313cd60acb1458d4ae5393671": {
-      "checked_at": "2026-12-03T01:06:12.689176+00:00",
-      "run_id": "47007759189",
+      "checked_at": "2026-12-03T12:56:27.730169+00:00",
+      "run_id": "47109558716",
       "result": {
         "status": "success",
         "found": 46,
@@ -973,20 +973,20 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a5108315a70ff1a860a0d4658bbf": {
-      "checked_at": "2026-12-03T01:06:12.689176+00:00",
-      "run_id": "47007759189",
+      "checked_at": "2026-12-03T12:56:27.730169+00:00",
+      "run_id": "47109558716",
       "result": {
         "status": "success",
         "found": 10,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 10 unique item(s)"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
     },
     "c556cd117ca5011e45b89fdf179e": {
-      "checked_at": "2026-12-03T00:42:53.956300+00:00",
-      "run_id": "47005018529",
+      "checked_at": "2026-12-03T12:56:27.730169+00:00",
+      "run_id": "47109558716",
       "result": {
         "status": "success",
         "found": 9,
@@ -1525,8 +1525,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "41d44ad61ae9532e31a558482fb3": {
-      "checked_at": "2026-12-03T01:06:12.689176+00:00",
-      "run_id": "47007759189",
+      "checked_at": "2026-12-03T12:56:27.730169+00:00",
+      "run_id": "47109558716",
       "result": {
         "status": "success",
         "found": 41,
@@ -1645,8 +1645,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "343af68382688b03fd58668ef927": {
-      "checked_at": "2026-12-03T01:06:12.689176+00:00",
-      "run_id": "47007759189",
+      "checked_at": "2026-12-03T12:56:27.730169+00:00",
+      "run_id": "47109558716",
       "result": {
         "status": "success",
         "found": 2,
