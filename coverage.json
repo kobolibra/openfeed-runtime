@@ -121,8 +121,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "4dbaf2d54515c1b11a1d67f65c2d": {
-      "checked_at": "2026-12-02T15:34:31.695140+00:00",
-      "run_id": "46915203886",
+      "checked_at": "2026-12-03T03:28:48.631341+00:00",
+      "run_id": "47027051176",
       "result": {
         "status": "success",
         "found": 0,
@@ -217,12 +217,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "9de058f25996c675723754e58c24": {
-      "checked_at": "2026-12-02T15:14:59.920884+00:00",
-      "run_id": "46911071315",
+      "checked_at": "2026-12-03T03:28:48.631341+00:00",
+      "run_id": "47027051176",
       "result": {
         "status": "success",
         "found": 15,
-        "inserted": 5,
+        "inserted": 0,
         "message": "1 page(s), 15 unique item(s)"
       },
       "identity_preserved": true,
@@ -289,13 +289,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "36a875f2330c7b86f1bab851a010": {
-      "checked_at": "2026-12-02T15:14:59.920884+00:00",
-      "run_id": "46911071315",
+      "checked_at": "2026-12-03T03:28:48.631341+00:00",
+      "run_id": "47027051176",
       "result": {
         "status": "success",
-        "found": 18,
+        "found": 17,
         "inserted": 0,
-        "message": "1 page(s), 18 unique item(s); unknown_dates=18"
+        "message": "1 page(s), 17 unique item(s); unknown_dates=17"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -961,8 +961,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "b8a01362be20ae4a0e1bd9e8faa2": {
-      "checked_at": "2026-12-02T15:34:31.695140+00:00",
-      "run_id": "46915203886",
+      "checked_at": "2026-12-03T03:28:48.631341+00:00",
+      "run_id": "47027051176",
       "result": {
         "status": "success",
         "found": 18,
@@ -1369,8 +1369,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1db6c9658190dce186c816897141": {
-      "checked_at": "2026-12-02T15:34:31.695140+00:00",
-      "run_id": "46915203886",
+      "checked_at": "2026-12-03T03:28:48.631341+00:00",
+      "run_id": "47027051176",
       "result": {
         "status": "success",
         "found": 6,
