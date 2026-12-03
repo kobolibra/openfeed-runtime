@@ -85,8 +85,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "96908363d036fb892f9d26df303e": {
-      "checked_at": "2026-12-03T00:23:35.604067+00:00",
-      "run_id": "47002220774",
+      "checked_at": "2026-12-03T12:14:37.677004+00:00",
+      "run_id": "47102896368",
       "result": {
         "status": "success",
         "found": 6,
@@ -745,12 +745,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1281f3238ff3691e5ab36d49b5af": {
-      "checked_at": "2026-12-03T00:02:19.140355+00:00",
-      "run_id": "46999343098",
+      "checked_at": "2026-12-03T12:14:37.677004+00:00",
+      "run_id": "47102896368",
       "result": {
         "status": "success",
         "found": 30,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       },
       "identity_preserved": true,
@@ -1177,13 +1177,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cfc9ad34ec3112b741ae80f567a6": {
-      "checked_at": "2026-12-03T00:02:19.140355+00:00",
-      "run_id": "46999343098",
+      "checked_at": "2026-12-03T12:14:37.677004+00:00",
+      "run_id": "47102896368",
       "result": {
-        "status": "success",
+        "status": "error",
         "found": 0,
         "inserted": 0,
-        "message": "; official empty listing confirmed; existing RSS retained"
+        "message": "Upstream connection failed: dns_resolution (ClientConnectorDNSError)"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -1333,8 +1333,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "3ab48d8d725c91abcc3f423217b6": {
-      "checked_at": "2026-12-03T00:23:35.604067+00:00",
-      "run_id": "47002220774",
+      "checked_at": "2026-12-03T12:14:37.677004+00:00",
+      "run_id": "47102896368",
       "result": {
         "status": "success",
         "found": 100,
@@ -1405,8 +1405,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "34a75f7c670dc6110f22df3cb6c2": {
-      "checked_at": "2026-12-03T00:23:35.604067+00:00",
-      "run_id": "47002220774",
+      "checked_at": "2026-12-03T12:14:37.677004+00:00",
+      "run_id": "47102896368",
       "result": {
         "status": "success",
         "found": 1,
