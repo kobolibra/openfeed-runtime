@@ -3,14 +3,16 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "b38bc1a473f6f10e07bb88a7def2",
-    "db44423d9c9c11a529bf77cca6fb",
-    "1192bfe3fc600887efa0ba6e8f10",
-    "00c8b28e8d6c8e70207d6c928f57"
+    "3e6e71ced7e2d7b4adc6e87d068c",
+    "f451dd0c3d136d6d947486868007",
+    "c47ebed13a44559fc68b780e1bd4",
+    "0f26170745cc27fae679d587b933",
+    "df1b1d03d8267129ae36122ad4ae",
+    "db44423d9c9c11a529bf77cca6fb"
   ],
   "results": [
     {
-      "id": "b38bc1a473f6f10e07bb88a7def2",
+      "id": "3e6e71ced7e2d7b4adc6e87d068c",
       "result": {
         "status": "success",
         "found": 0,
@@ -19,17 +21,16 @@
       }
     },
     {
-      "id": "db44423d9c9c11a529bf77cca6fb",
+      "id": "f451dd0c3d136d6d947486868007",
       "result": {
-        "status": "error",
-        "found": 0,
+        "status": "success",
+        "found": 100,
         "inserted": 0,
-        "message": "Upstream HTTP 503",
-        "retry_after": 600
+        "message": "1 page(s), 100 unique item(s); extraction limit reached"
       }
     },
     {
-      "id": "1192bfe3fc600887efa0ba6e8f10",
+      "id": "c47ebed13a44559fc68b780e1bd4",
       "result": {
         "status": "success",
         "found": 3,
@@ -38,12 +39,30 @@
       }
     },
     {
-      "id": "00c8b28e8d6c8e70207d6c928f57",
+      "id": "0f26170745cc27fae679d587b933",
       "result": {
         "status": "success",
-        "found": 30,
+        "found": 3,
         "inserted": 0,
-        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
+        "message": "1 page(s), 3 unique item(s); unknown_dates=3"
+      }
+    },
+    {
+      "id": "df1b1d03d8267129ae36122ad4ae",
+      "result": {
+        "status": "success",
+        "found": 9,
+        "inserted": 1,
+        "message": "1 page(s), 9 unique item(s)"
+      }
+    },
+    {
+      "id": "db44423d9c9c11a529bf77cca6fb",
+      "result": {
+        "status": "success",
+        "found": 10,
+        "inserted": 0,
+        "message": ""
       }
     }
   ],
@@ -206,7 +225,7 @@
     },
     {
       "id": "3e6e71ced7e2d7b4adc6e87d068c",
-      "next_run": "2026-12-03T01:41:03+00:00",
+      "next_run": "2026-12-03T13:41:03+00:00",
       "schedule_phase_seconds": 6063
     },
     {
@@ -481,7 +500,7 @@
     },
     {
       "id": "df1b1d03d8267129ae36122ad4ae",
-      "next_run": "2026-12-03T01:57:53+00:00",
+      "next_run": "2026-12-03T13:57:53+00:00",
       "schedule_phase_seconds": 7073
     },
     {
@@ -541,7 +560,7 @@
     },
     {
       "id": "c47ebed13a44559fc68b780e1bd4",
-      "next_run": "2026-12-03T01:49:28+00:00",
+      "next_run": "2026-12-03T13:49:28+00:00",
       "schedule_phase_seconds": 6568
     },
     {
@@ -811,7 +830,7 @@
     },
     {
       "id": "f451dd0c3d136d6d947486868007",
-      "next_run": "2026-12-03T01:45:15+00:00",
+      "next_run": "2026-12-03T13:45:15+00:00",
       "schedule_phase_seconds": 6315
     },
     {
@@ -876,7 +895,7 @@
     },
     {
       "id": "0f26170745cc27fae679d587b933",
-      "next_run": "2026-12-03T01:53:41+00:00",
+      "next_run": "2026-12-03T13:53:41+00:00",
       "schedule_phase_seconds": 6821
     },
     {
@@ -900,23 +919,10 @@
       "schedule_phase_seconds": 17684
     }
   ],
-  "recoveries": [
-    {
-      "feed_id": "db44423d9c9c11a529bf77cca6fb",
-      "cycle": 41580,
-      "failures": 1,
-      "not_before": "2026-12-03T01:48:53.607344+00:00",
-      "expires_at": "2026-12-03T13:28:25+00:00"
-    }
-  ],
-  "cooldowns": [
-    {
-      "host": "www.chinalawinsight.com",
-      "until_at": "2026-12-03T01:51:48.605980+00:00"
-    }
-  ],
-  "elapsed_seconds": 301.941,
+  "recoveries": [],
+  "cooldowns": [],
+  "elapsed_seconds": 301.419,
   "input_db_unchanged": true,
-  "input_sha256": "308b8807ddc921bd6d174ff9bae613b8d90ee5aa8d9f54c773c3a2ec98d83f66",
-  "shadow_sha256": "14ee82356571a25821bd5aa7059c9536634ad0ceff1deb7792655eac3746af13"
+  "input_sha256": "14ee82356571a25821bd5aa7059c9536634ad0ceff1deb7792655eac3746af13",
+  "shadow_sha256": "1ff791fe891d0f9201f922bee46587032536e3313ddb4dcaa3bf118e649cbb5e"
 }
