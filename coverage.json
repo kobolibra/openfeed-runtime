@@ -25,12 +25,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "0191d431ee1ec76ccc886ed516a5": {
-      "checked_at": "2026-12-02T12:31:51.212426+00:00",
-      "run_id": "46881154198",
+      "checked_at": "2026-12-03T00:42:53.956300+00:00",
+      "run_id": "47005018529",
       "result": {
         "status": "success",
         "found": 45,
-        "inserted": 1,
+        "inserted": 0,
         "message": "3 page(s), 45 unique item(s); extraction limit reached; unknown_dates=45"
       },
       "identity_preserved": true,
@@ -985,8 +985,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "c556cd117ca5011e45b89fdf179e": {
-      "checked_at": "2026-12-02T12:52:57.166477+00:00",
-      "run_id": "46884586409",
+      "checked_at": "2026-12-03T00:42:53.956300+00:00",
+      "run_id": "47005018529",
       "result": {
         "status": "success",
         "found": 9,
@@ -1537,12 +1537,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "ee2655e0114c7edee2f5c3537da0": {
-      "checked_at": "2026-12-02T12:52:57.166477+00:00",
-      "run_id": "46884586409",
+      "checked_at": "2026-12-03T00:42:53.956300+00:00",
+      "run_id": "47005018529",
       "result": {
         "status": "success",
         "found": 8,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 8 unique item(s); unknown_dates=8"
       },
       "identity_preserved": true,
@@ -1801,12 +1801,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "263e0efaca3a799363c747ea1e13": {
-      "checked_at": "2026-12-02T12:31:51.212426+00:00",
-      "run_id": "46881154198",
+      "checked_at": "2026-12-03T00:42:53.956300+00:00",
+      "run_id": "47005018529",
       "result": {
         "status": "success",
         "found": 30,
-        "inserted": 0,
+        "inserted": 2,
         "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       },
       "identity_preserved": true,
