@@ -3,46 +3,46 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "d1beae3498463bcfe85cc730c54e",
-    "3a5915df96d8f9e31c307348f558",
-    "f1d1dcc47c44790edd8d92ce14c5",
-    "db5c13189d63d70687632e3589ae"
+    "4401a5b18d5dd07acc8ee80b9a65",
+    "d16e70f789387258e7baf6d59226",
+    "44ce86be10e4f2dafe8b6ee1e56f",
+    "5d0fcb5517e78d2e0d9d3da9ac8b"
   ],
   "results": [
     {
-      "id": "d1beae3498463bcfe85cc730c54e",
+      "id": "4401a5b18d5dd07acc8ee80b9a65",
       "result": {
         "status": "success",
-        "found": 0,
+        "found": 72,
         "inserted": 0,
-        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
+        "message": "1 page(s), 72 unique item(s)"
       }
     },
     {
-      "id": "3a5915df96d8f9e31c307348f558",
+      "id": "d16e70f789387258e7baf6d59226",
       "result": {
         "status": "success",
-        "found": 3,
+        "found": 19,
         "inserted": 0,
-        "message": "1 page(s), 3 unique item(s)"
+        "message": "1 page(s), 19 unique item(s)"
       }
     },
     {
-      "id": "f1d1dcc47c44790edd8d92ce14c5",
+      "id": "44ce86be10e4f2dafe8b6ee1e56f",
       "result": {
-        "status": "error",
-        "found": 0,
+        "status": "success",
+        "found": 9,
         "inserted": 0,
-        "message": "Upstream HTTP 403"
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
       }
     },
     {
-      "id": "db5c13189d63d70687632e3589ae",
+      "id": "5d0fcb5517e78d2e0d9d3da9ac8b",
       "result": {
         "status": "success",
-        "found": 16,
+        "found": 6,
         "inserted": 0,
-        "message": "1 page(s), 16 unique item(s); unknown_dates=16"
+        "message": "1 page(s), 6 unique item(s); unknown_dates=6"
       }
     }
   ],
@@ -185,7 +185,7 @@
     },
     {
       "id": "44ce86be10e4f2dafe8b6ee1e56f",
-      "next_run": "2026-12-04T17:49:28+00:00",
+      "next_run": "2026-12-05T05:49:28+00:00",
       "schedule_phase_seconds": 20968
     },
     {
@@ -535,7 +535,7 @@
     },
     {
       "id": "d16e70f789387258e7baf6d59226",
-      "next_run": "2026-12-04T17:45:15+00:00",
+      "next_run": "2026-12-05T05:45:15+00:00",
       "schedule_phase_seconds": 20715
     },
     {
@@ -550,7 +550,7 @@
     },
     {
       "id": "4401a5b18d5dd07acc8ee80b9a65",
-      "next_run": "2026-12-04T17:41:03+00:00",
+      "next_run": "2026-12-05T05:41:03+00:00",
       "schedule_phase_seconds": 20463
     },
     {
@@ -640,7 +640,7 @@
     },
     {
       "id": "5d0fcb5517e78d2e0d9d3da9ac8b",
-      "next_run": "2026-12-04T17:53:41+00:00",
+      "next_run": "2026-12-05T05:53:41+00:00",
       "schedule_phase_seconds": 21221
     },
     {
@@ -901,8 +901,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.052,
+  "elapsed_seconds": 181.838,
   "input_db_unchanged": true,
-  "input_sha256": "a7ae7af76cdd455b6a51518e6c7338080ee6d022a6fa5f42968c805a65934ec5",
-  "shadow_sha256": "f5c4cfded8003f6e9f36e64a3e5d18665be4c1d341e0acdcaefd35d9af61bce3"
+  "input_sha256": "f5c4cfded8003f6e9f36e64a3e5d18665be4c1d341e0acdcaefd35d9af61bce3",
+  "shadow_sha256": "02c53a60ec8f2dc9d3e8dedcd8f8f9b6ae8edaab74fb21f642fe1b3b3e2cec34"
 }
