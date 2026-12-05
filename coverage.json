@@ -133,8 +133,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "481313cd60acb1458d4ae5393671": {
-      "checked_at": "2026-12-05T00:51:20.421396+00:00",
-      "run_id": "47456654133",
+      "checked_at": "2026-12-05T13:01:15.283055+00:00",
+      "run_id": "47522177844",
       "result": {
         "status": "success",
         "found": 46,
@@ -973,12 +973,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a5108315a70ff1a860a0d4658bbf": {
-      "checked_at": "2026-12-05T01:10:45.700336+00:00",
-      "run_id": "47459020082",
+      "checked_at": "2026-12-05T13:01:15.283055+00:00",
+      "run_id": "47522177844",
       "result": {
         "status": "success",
         "found": 10,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 10 unique item(s)"
       },
       "identity_preserved": true,
@@ -1525,8 +1525,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "41d44ad61ae9532e31a558482fb3": {
-      "checked_at": "2026-12-05T00:51:20.421396+00:00",
-      "run_id": "47456654133",
+      "checked_at": "2026-12-05T13:01:15.283055+00:00",
+      "run_id": "47522177844",
       "result": {
         "status": "success",
         "found": 41,
@@ -1549,8 +1549,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cae3ecc842cffe49c3a31b612f18": {
-      "checked_at": "2026-12-05T01:10:45.700336+00:00",
-      "run_id": "47459020082",
+      "checked_at": "2026-12-05T13:01:15.283055+00:00",
+      "run_id": "47522177844",
       "result": {
         "status": "success",
         "found": 9,
@@ -1645,8 +1645,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "343af68382688b03fd58668ef927": {
-      "checked_at": "2026-12-05T00:51:20.421396+00:00",
-      "run_id": "47456654133",
+      "checked_at": "2026-12-05T13:01:15.283055+00:00",
+      "run_id": "47522177844",
       "result": {
         "status": "success",
         "found": 2,
