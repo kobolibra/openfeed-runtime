@@ -3,32 +3,52 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "81b5366df03ba7abccbddefaa2c7",
-    "8ec4c9da20a6ac465cf510ca03ee",
-    "1535321512999d4aafe5eaaadf4c",
-    "2eb8b49b0b9c5e0169935df73497"
+    "b38bc1a473f6f10e07bb88a7def2",
+    "db44423d9c9c11a529bf77cca6fb",
+    "1192bfe3fc600887efa0ba6e8f10",
+    "3e6e71ced7e2d7b4adc6e87d068c",
+    "f451dd0c3d136d6d947486868007",
+    "00c8b28e8d6c8e70207d6c928f57"
   ],
   "results": [
     {
-      "id": "81b5366df03ba7abccbddefaa2c7",
+      "id": "b38bc1a473f6f10e07bb88a7def2",
       "result": {
         "status": "success",
-        "found": 30,
-        "inserted": 0,
-        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
-      }
-    },
-    {
-      "id": "8ec4c9da20a6ac465cf510ca03ee",
-      "result": {
-        "status": "error",
         "found": 0,
         "inserted": 0,
-        "message": "Upstream HTTP 403"
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
     },
     {
-      "id": "1535321512999d4aafe5eaaadf4c",
+      "id": "db44423d9c9c11a529bf77cca6fb",
+      "result": {
+        "status": "success",
+        "found": 10,
+        "inserted": 0,
+        "message": ""
+      }
+    },
+    {
+      "id": "1192bfe3fc600887efa0ba6e8f10",
+      "result": {
+        "status": "success",
+        "found": 3,
+        "inserted": 0,
+        "message": "1 page(s), 3 unique item(s); unknown_dates=3"
+      }
+    },
+    {
+      "id": "3e6e71ced7e2d7b4adc6e87d068c",
+      "result": {
+        "status": "success",
+        "found": 0,
+        "inserted": 0,
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
+      }
+    },
+    {
+      "id": "f451dd0c3d136d6d947486868007",
       "result": {
         "status": "success",
         "found": 100,
@@ -37,21 +57,16 @@
       }
     },
     {
-      "id": "2eb8b49b0b9c5e0169935df73497",
+      "id": "00c8b28e8d6c8e70207d6c928f57",
       "result": {
         "status": "success",
-        "found": 4,
+        "found": 30,
         "inserted": 0,
-        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
+        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       }
     }
   ],
-  "deferred": [
-    {
-      "id": "b38bc1a473f6f10e07bb88a7def2",
-      "reason": "domain_start_gap"
-    }
-  ],
+  "deferred": [],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -115,7 +130,7 @@
     },
     {
       "id": "b38bc1a473f6f10e07bb88a7def2",
-      "next_run": "2026-12-06T01:24:12+00:00",
+      "next_run": "2026-12-06T13:24:12+00:00",
       "schedule_phase_seconds": 5052
     },
     {
@@ -210,7 +225,7 @@
     },
     {
       "id": "3e6e71ced7e2d7b4adc6e87d068c",
-      "next_run": "2026-12-06T01:41:03+00:00",
+      "next_run": "2026-12-06T13:41:03+00:00",
       "schedule_phase_seconds": 6063
     },
     {
@@ -225,7 +240,7 @@
     },
     {
       "id": "db44423d9c9c11a529bf77cca6fb",
-      "next_run": "2026-12-06T01:28:25+00:00",
+      "next_run": "2026-12-06T13:28:25+00:00",
       "schedule_phase_seconds": 5305
     },
     {
@@ -560,7 +575,7 @@
     },
     {
       "id": "1192bfe3fc600887efa0ba6e8f10",
-      "next_run": "2026-12-06T01:32:37+00:00",
+      "next_run": "2026-12-06T13:32:37+00:00",
       "schedule_phase_seconds": 5557
     },
     {
@@ -720,7 +735,7 @@
     },
     {
       "id": "00c8b28e8d6c8e70207d6c928f57",
-      "next_run": "2026-12-06T01:36:50+00:00",
+      "next_run": "2026-12-06T13:36:50+00:00",
       "schedule_phase_seconds": 5810
     },
     {
@@ -815,7 +830,7 @@
     },
     {
       "id": "f451dd0c3d136d6d947486868007",
-      "next_run": "2026-12-06T01:45:15+00:00",
+      "next_run": "2026-12-06T13:45:15+00:00",
       "schedule_phase_seconds": 6315
     },
     {
@@ -906,8 +921,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.003,
+  "elapsed_seconds": 302.029,
   "input_db_unchanged": true,
-  "input_sha256": "bb2898adfb215422daafdad540d2a86da3a5344a3d9b054fb3b92e9847a7a090",
-  "shadow_sha256": "07b24d781f8f68b0786419c65b3c16cf27ea683824671fcfed54e3e448c7a7c8"
+  "input_sha256": "07b24d781f8f68b0786419c65b3c16cf27ea683824671fcfed54e3e448c7a7c8",
+  "shadow_sha256": "5f773dd6ec84dd3e1cd9ad63387bcde94bf07b7069ab04888cdd8df516c750fc"
 }
