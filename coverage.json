@@ -938,8 +938,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "2eb8b49b0b9c5e0169935df73497": {
-      "checked_at": "2026-12-05T13:41:29.723880+00:00",
-      "run_id": "47525848427",
+      "checked_at": "2026-12-06T01:31:47.568773+00:00",
+      "run_id": "47593045948",
       "result": {
         "status": "success",
         "found": 4,
@@ -1430,8 +1430,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "81b5366df03ba7abccbddefaa2c7": {
-      "checked_at": "2026-12-05T13:22:21.887209+00:00",
-      "run_id": "47524004252",
+      "checked_at": "2026-12-06T01:31:47.568773+00:00",
+      "run_id": "47593045948",
       "result": {
         "status": "success",
         "found": 30,
@@ -1910,13 +1910,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "8ec4c9da20a6ac465cf510ca03ee": {
-      "checked_at": "2026-12-05T13:22:21.887209+00:00",
-      "run_id": "47524004252",
+      "checked_at": "2026-12-06T01:31:47.568773+00:00",
+      "run_id": "47593045948",
       "result": {
-        "status": "success",
-        "found": 24,
+        "status": "error",
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 24 unique item(s); unknown_dates=24"
+        "message": "Upstream HTTP 403"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -2030,8 +2030,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1535321512999d4aafe5eaaadf4c": {
-      "checked_at": "2026-12-05T13:41:29.723880+00:00",
-      "run_id": "47525848427",
+      "checked_at": "2026-12-06T01:31:47.568773+00:00",
+      "run_id": "47593045948",
       "result": {
         "status": "success",
         "found": 100,
