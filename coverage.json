@@ -85,8 +85,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "96908363d036fb892f9d26df303e": {
-      "checked_at": "2026-12-07T00:30:56.086989+00:00",
-      "run_id": "47722277915",
+      "checked_at": "2026-12-07T12:21:00.179181+00:00",
+      "run_id": "47818066112",
       "result": {
         "status": "success",
         "found": 6,
@@ -349,13 +349,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1c38037ce85170da822671f398b8": {
-      "checked_at": "2026-12-07T00:30:56.086989+00:00",
-      "run_id": "47722277915",
+      "checked_at": "2026-12-07T12:21:00.179181+00:00",
+      "run_id": "47818066112",
       "result": {
-        "status": "success",
-        "found": 10,
+        "status": "error",
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 10 unique item(s); unknown_dates=10"
+        "message": "Upstream HTTP 404"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -745,8 +745,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1281f3238ff3691e5ab36d49b5af": {
-      "checked_at": "2026-12-07T00:09:56.099122+00:00",
-      "run_id": "47720025117",
+      "checked_at": "2026-12-07T12:21:00.179181+00:00",
+      "run_id": "47818066112",
       "result": {
         "status": "success",
         "found": 30,
@@ -1177,8 +1177,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cfc9ad34ec3112b741ae80f567a6": {
-      "checked_at": "2026-12-07T11:59:20.261434+00:00",
-      "run_id": "47814708303",
+      "checked_at": "2026-12-07T12:21:00.179181+00:00",
+      "run_id": "47818066112",
       "result": {
         "status": "error",
         "found": 0,
@@ -1333,8 +1333,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "3ab48d8d725c91abcc3f423217b6": {
-      "checked_at": "2026-12-07T00:09:56.099122+00:00",
-      "run_id": "47720025117",
+      "checked_at": "2026-12-07T12:21:00.179181+00:00",
+      "run_id": "47818066112",
       "result": {
         "status": "success",
         "found": 100,
@@ -1405,13 +1405,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "34a75f7c670dc6110f22df3cb6c2": {
-      "checked_at": "2026-12-07T00:09:56.099122+00:00",
-      "run_id": "47720025117",
+      "checked_at": "2026-12-07T12:21:00.179181+00:00",
+      "run_id": "47818066112",
       "result": {
-        "status": "error",
-        "found": 0,
+        "status": "success",
+        "found": 1,
         "inserted": 0,
-        "message": "Upstream connection failed: tls_certificate (ClientConnectorCertificateError)"
+        "message": "1 page(s), 1 unique item(s)"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
