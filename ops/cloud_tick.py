@@ -60,9 +60,10 @@ def tick(run_id,public_checkout=None):
         io=ROOT/'cloud-io';io.mkdir(mode=0o700);shutil.copyfile(db,io/'input.sqlite3')
         run('sudo','chown','-R','10001:10001',str(io))
         compose=['docker','compose','-f',str(ROOT/'compose.cloud.yaml'),'--profile','browser']
+        repair_args=['--repair-legacy-recipes'] if production else []
         try:
             if work['browser_needed']:run(*compose,'up','--build','-d','browser-worker')
-            run(*compose,'run','--build','--rm','cycle','--input-db','/cloud-io/input.sqlite3','--output','/cloud-io/cycle','--mode','shadow-live','--max-feeds',str(max(6,len(targets))),'--budget-seconds','330','--wait-for-start',*[arg for ident in targets for arg in ['--feed-id',ident]])
+            run(*compose,'run','--build','--rm','cycle','--input-db','/cloud-io/input.sqlite3','--output','/cloud-io/cycle','--mode','shadow-live','--max-feeds',str(max(6,len(targets))),'--budget-seconds','330','--wait-for-start',*repair_args,*[arg for ident in targets for arg in ['--feed-id',ident]])
         finally:
             run(*compose,'down','--volumes')
             run('sudo','chown','-R',str(os.getuid())+':'+str(os.getgid()),str(io))

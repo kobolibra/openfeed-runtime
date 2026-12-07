@@ -152,7 +152,7 @@ class Store:
             (SELECT MAX(revision) FROM feed_revisions WHERE feed_id=feeds.id) AS recipe_revision
             FROM feeds WHERE feeds.id=?''',(ident,)))
     def list(self): return [self.public(r) for r in self.fetchall('SELECT * FROM feeds ORDER BY created_at DESC')]
-    def update(self,ident,data,*,action='updated'):
+    def update(self,ident,data,*,action='updated',preserve_schedule=False):
         keys=['title','description','source_url','kind','interval_minutes','enabled','recipe']
         sets=[]; params=[]
         for k in keys:
@@ -160,14 +160,16 @@ class Store:
                 sets.append(k+'=?')
                 params.append(json.dumps(data[k]) if k=='recipe' else int(data[k]) if k=='enabled' else data[k])
         if not sets: return self.get(ident)
-        sets.append('next_run=?');params.append(utcnow())
+        if not preserve_schedule:
+            sets.append('next_run=?');params.append(utcnow())
         params.append(ident)
         with _lock:
             self.db.execute('BEGIN IMMEDIATE')
             try:
                 self.db.execute('UPDATE feeds SET '+','.join(sets)+' WHERE id=?',params)
-                self._ensure_phase(ident)
-                self.db.execute('DELETE FROM recoveries WHERE feed_id=?',(ident,))
+                if not preserve_schedule:
+                    self._ensure_phase(ident)
+                    self.db.execute('DELETE FROM recoveries WHERE feed_id=?',(ident,))
                 self._record_revision(ident,action)
                 self.db.execute('COMMIT')
             except Exception:
