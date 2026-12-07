@@ -145,8 +145,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "3187fad822221523e6f592197f84": {
-      "checked_at": "2026-12-07T07:16:45.674248+00:00",
-      "run_id": "47769723232",
+      "checked_at": "2026-12-07T19:08:40.296229+00:00",
+      "run_id": "47897494072",
       "result": {
         "status": "success",
         "found": 8,
@@ -325,8 +325,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "75ed9b961c603c710d884a710e4c": {
-      "checked_at": "2026-12-07T06:57:30.429272+00:00",
-      "run_id": "47766982267",
+      "checked_at": "2026-12-07T19:08:40.296229+00:00",
+      "run_id": "47897494072",
       "result": {
         "status": "success",
         "found": 12,
@@ -553,12 +553,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "050884e1881fdd777f12cc9cb14e": {
-      "checked_at": "2026-12-07T07:16:45.674248+00:00",
-      "run_id": "47769723232",
+      "checked_at": "2026-12-07T19:08:40.296229+00:00",
+      "run_id": "47897494072",
       "result": {
         "status": "success",
         "found": 4,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 4 unique item(s); unknown_dates=1"
       },
       "identity_preserved": true,
@@ -625,8 +625,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "b33479b74b661b29d5788aef2ebc": {
-      "checked_at": "2026-12-07T06:57:30.429272+00:00",
-      "run_id": "47766982267",
+      "checked_at": "2026-12-07T19:08:40.296229+00:00",
+      "run_id": "47897494072",
       "result": {
         "status": "success",
         "found": 0,
@@ -1453,8 +1453,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "9ac0bd99916b794c2381b0dc4583": {
-      "checked_at": "2026-12-07T07:16:45.674248+00:00",
-      "run_id": "47769723232",
+      "checked_at": "2026-12-07T19:08:40.296229+00:00",
+      "run_id": "47897494072",
       "result": {
         "status": "success",
         "found": 9,
