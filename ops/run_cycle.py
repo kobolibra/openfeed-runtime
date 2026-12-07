@@ -26,13 +26,17 @@ def prepare(source,output):
     dest.chmod(0o600)
     return dest
 
-async def cycle(db,output,mode,max_feeds,budget,fixtures,feed_ids,wait_for_start=False,public_base="https://kobolibra.github.io/openfeed-feeds"):
+async def cycle(db,output,mode,max_feeds,budget,fixtures,feed_ids,wait_for_start=False,public_base="https://kobolibra.github.io/openfeed-feeds",repair_legacy_recipes=False):
     if 'openfeed.app' in sys.modules:raise RuntimeError('Use a fresh CLI process, app already imported')
     os.environ['OPENFEED_DB']=str(db);os.environ['OPENFEED_ENABLE_SCHEDULER']='0'
     os.environ['OPENFEED_PUBLIC_URL']=public_base.rstrip('/')
     import openfeed.app as app
     started=time.monotonic();result=[]
     try:
+        repaired = []
+        if repair_legacy_recipes:
+            from ops.repair_legacy_recipes import apply_repairs
+            repaired = apply_repairs(app.store)
         if mode=='fixtures':
             mapping=json.loads(fixtures.read_text())
             async def captured(url,**options):
@@ -62,6 +66,8 @@ async def cycle(db,output,mode,max_feeds,budget,fixtures,feed_ids,wait_for_start
                 (siblings if host in seen else first).append(candidate);seen.add(host)
             candidates=first+siblings
         report={'mode':mode,'shadow_only':True,'published':False,'selected':[],'results':result,'deferred':[]}
+        if repaired:
+            report['repaired_recipes'] = repaired
         # Persist starts in the shadow DB so a subsequent cycle based on this
         # checkpoint cannot evade spacing by restarting the Python process.
         app.store.db.execute('CREATE TABLE IF NOT EXISTS shadow_cycle_starts (host TEXT PRIMARY KEY, started REAL NOT NULL)')
@@ -120,11 +126,12 @@ async def cycle(db,output,mode,max_feeds,budget,fixtures,feed_ids,wait_for_start
 def main():
     p=argparse.ArgumentParser();p.add_argument('--input-db',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
     p.add_argument('--mode',choices=['plan','fixtures','shadow-live'],default='plan');p.add_argument('--fixtures',type=Path);p.add_argument('--feed-id',action='append',default=[])
-    p.add_argument('--wait-for-start',action='store_true');p.add_argument('--max-feeds',type=int,default=3);p.add_argument('--budget-seconds',type=float,default=120);a=p.parse_args()
+    p.add_argument('--wait-for-start',action='store_true');p.add_argument('--max-feeds',type=int,default=3);p.add_argument('--budget-seconds',type=float,default=120)
+    p.add_argument('--repair-legacy-recipes',action='store_true');a=p.parse_args()
     if not 1<=a.max_feeds<=100 or not 0<a.budget_seconds<=3600:p.error('Invalid bounded cycle limits')
     if a.mode=='fixtures' and not a.fixtures:p.error('--fixtures required')
     os.umask(0o077);source=a.input_db.resolve(strict=True);before=digest(source);db=prepare(source,a.output)
-    report=asyncio.run(cycle(db,a.output.resolve(),a.mode,a.max_feeds,a.budget_seconds,a.fixtures.resolve() if a.fixtures else None,a.feed_id,a.wait_for_start))
+    report=asyncio.run(cycle(db,a.output.resolve(),a.mode,a.max_feeds,a.budget_seconds,a.fixtures.resolve() if a.fixtures else None,a.feed_id,a.wait_for_start,repair_legacy_recipes=a.repair_legacy_recipes))
     report['input_db_unchanged']=before==digest(source);report['input_sha256']=before;report['shadow_sha256']=digest(db)
     (a.output/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     if not report['input_db_unchanged']:raise RuntimeError('Input changed externally; do not use this run as preservation evidence')
