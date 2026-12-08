@@ -3,90 +3,70 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "cad6c9f2576dd2af143567e610e3",
-    "ced67fb8de120a2c2dcce160c07d",
-    "f0ce0ac0c2d5fff18126e0c0562d",
-    "2271a98fe28dbe6eff10e907bb82",
-    "b107d4252ea0aa97e2da71ff1ed0",
-    "63f21928026673f1b555b625b882"
+    "d30386f6fe165ba7b2acc2d1985d",
+    "e421960cd65285a070c5056b6d52",
+    "d9babe8486d2816ff18022162de9",
+    "b5b0e3074525c1f2745d3cfb76ee",
+    "694dbeab087f3ed0ca6f243a435b",
+    "543d52f0b4288c9dc8dec0cdf4fc"
   ],
   "results": [
     {
-      "id": "cad6c9f2576dd2af143567e610e3",
+      "id": "d30386f6fe165ba7b2acc2d1985d",
       "result": {
         "status": "success",
-        "found": 30,
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
     },
     {
-      "id": "ced67fb8de120a2c2dcce160c07d",
+      "id": "e421960cd65285a070c5056b6d52",
+      "result": {
+        "status": "success",
+        "found": 8,
+        "inserted": 0,
+        "message": "1 page(s), 8 unique item(s); unknown_dates=7"
+      }
+    },
+    {
+      "id": "d9babe8486d2816ff18022162de9",
       "result": {
         "status": "success",
         "found": 20,
         "inserted": 0,
-        "message": "1 page(s), 20 unique item(s)"
+        "message": "1 page(s), 20 unique item(s); unknown_dates=20"
       }
     },
     {
-      "id": "f0ce0ac0c2d5fff18126e0c0562d",
+      "id": "b5b0e3074525c1f2745d3cfb76ee",
       "result": {
         "status": "success",
-        "found": 100,
+        "found": 10,
         "inserted": 0,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+        "message": "1 page(s), 10 unique item(s)"
       }
     },
     {
-      "id": "2271a98fe28dbe6eff10e907bb82",
+      "id": "694dbeab087f3ed0ca6f243a435b",
       "result": {
         "status": "success",
-        "found": 9,
+        "found": 8,
         "inserted": 0,
-        "message": "1 page(s), 9 unique item(s)"
+        "message": "1 page(s), 8 unique item(s); unknown_dates=8"
       }
     },
     {
-      "id": "b107d4252ea0aa97e2da71ff1ed0",
-      "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "No valid items extracted; existing RSS was preserved"
-      }
-    },
-    {
-      "id": "63f21928026673f1b555b625b882",
+      "id": "543d52f0b4288c9dc8dec0cdf4fc",
       "result": {
         "status": "success",
-        "found": 50,
+        "found": 37,
         "inserted": 0,
-        "message": "1 page(s), 50 unique item(s); unknown_dates=4"
+        "message": "1 page(s), 37 unique item(s)"
       }
     }
   ],
   "deferred": [
-    {
-      "id": "e421960cd65285a070c5056b6d52",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "d9babe8486d2816ff18022162de9",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "b5b0e3074525c1f2745d3cfb76ee",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "694dbeab087f3ed0ca6f243a435b",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "543d52f0b4288c9dc8dec0cdf4fc",
-      "reason": "max_feeds"
-    },
     {
       "id": "2defba9c8f8075e5d91daa062359",
       "reason": "max_feeds"
@@ -144,11 +124,19 @@
       "reason": "max_feeds"
     },
     {
+      "id": "e5609c170149df3d5d17a41655cd",
+      "reason": "max_feeds"
+    },
+    {
       "id": "c32e683ece138c00a16b94e0ad54",
       "reason": "max_feeds"
     },
     {
       "id": "75ed9b961c603c710d884a710e4c",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "9ac0bd99916b794c2381b0dc4583",
       "reason": "max_feeds"
     },
     {
@@ -160,15 +148,23 @@
       "reason": "max_feeds"
     },
     {
+      "id": "772e3af9bb4db92095756ce4d940",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "5667928b6c41735f365c5d6d946b",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "e367743c892e462a0843d6125e91",
+      "reason": "max_feeds"
+    },
+    {
       "id": "cfc9ad34ec3112b741ae80f567a6",
       "reason": "max_feeds"
     },
     {
       "id": "8ec4c9da20a6ac465cf510ca03ee",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "d30386f6fe165ba7b2acc2d1985d",
       "reason": "max_feeds"
     },
     {
@@ -278,14 +274,6 @@
     {
       "id": "54d4e7fd510dd894e7370a162676",
       "reason": "max_feeds"
-    },
-    {
-      "id": "e5609c170149df3d5d17a41655cd",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "9ac0bd99916b794c2381b0dc4583",
-      "reason": "max_feeds"
     }
   ],
   "next_schedule": [
@@ -361,7 +349,7 @@
     },
     {
       "id": "d30386f6fe165ba7b2acc2d1985d",
-      "next_run": "2026-12-08T04:50:31+00:00",
+      "next_run": "2026-12-09T04:50:31+00:00",
       "schedule_phase_seconds": 17431
     },
     {
@@ -706,7 +694,7 @@
     },
     {
       "id": "b5b0e3074525c1f2745d3cfb76ee",
-      "next_run": "2026-12-08T16:42:06+00:00",
+      "next_run": "2026-12-09T04:42:06+00:00",
       "schedule_phase_seconds": 16926
     },
     {
@@ -736,7 +724,7 @@
     },
     {
       "id": "e421960cd65285a070c5056b6d52",
-      "next_run": "2026-12-08T16:33:41+00:00",
+      "next_run": "2026-12-09T04:33:41+00:00",
       "schedule_phase_seconds": 16421
     },
     {
@@ -1071,7 +1059,7 @@
     },
     {
       "id": "694dbeab087f3ed0ca6f243a435b",
-      "next_run": "2026-12-08T16:46:18+00:00",
+      "next_run": "2026-12-09T04:46:18+00:00",
       "schedule_phase_seconds": 17178
     },
     {
@@ -1126,7 +1114,7 @@
     },
     {
       "id": "d9babe8486d2816ff18022162de9",
-      "next_run": "2026-12-08T16:37:53+00:00",
+      "next_run": "2026-12-09T04:37:53+00:00",
       "schedule_phase_seconds": 16673
     },
     {
@@ -1136,7 +1124,7 @@
     },
     {
       "id": "543d52f0b4288c9dc8dec0cdf4fc",
-      "next_run": "2026-12-08T16:54:44+00:00",
+      "next_run": "2026-12-09T04:54:44+00:00",
       "schedule_phase_seconds": 17684
     }
   ],
@@ -1157,8 +1145,8 @@
     }
   ],
   "cooldowns": [],
-  "elapsed_seconds": 302.381,
+  "elapsed_seconds": 300.879,
   "input_db_unchanged": true,
-  "input_sha256": "20c9a37cd08cf4fb5656ddce51a140fe2927bca75ee49b0ce992428ffe5bda22",
-  "shadow_sha256": "532ebd1ab54c7316e3f9209cfd56adc5d30d39c9d77d1eec9ad8ef33d7ac99a8"
+  "input_sha256": "532ebd1ab54c7316e3f9209cfd56adc5d30d39c9d77d1eec9ad8ef33d7ac99a8",
+  "shadow_sha256": "6d8498fd188690570c6add6a55c8aa73717d14801ce11e16572e97bd06765714"
 }
