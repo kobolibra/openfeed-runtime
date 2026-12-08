@@ -3,90 +3,70 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "863ca92d5a2e922b14611890e3a0",
-    "468916ea3ce7af24f3d2d5518e5c",
-    "73e7bbee1f53155010dc341b69ac",
-    "4f0c0cbd0ddda6cc579749f7813d",
-    "404cdac92f0b8a48f80e086e86f1",
-    "2dd3aabfba0109b26be93ac2cb0d"
+    "cad6c9f2576dd2af143567e610e3",
+    "ced67fb8de120a2c2dcce160c07d",
+    "f0ce0ac0c2d5fff18126e0c0562d",
+    "2271a98fe28dbe6eff10e907bb82",
+    "b107d4252ea0aa97e2da71ff1ed0",
+    "63f21928026673f1b555b625b882"
   ],
   "results": [
     {
-      "id": "863ca92d5a2e922b14611890e3a0",
-      "result": {
-        "status": "success",
-        "found": 16,
-        "inserted": 0,
-        "message": "1 page(s), 16 unique item(s); unknown_dates=16"
-      }
-    },
-    {
-      "id": "468916ea3ce7af24f3d2d5518e5c",
-      "result": {
-        "status": "success",
-        "found": 65,
-        "inserted": 0,
-        "message": "1 page(s), 65 unique item(s)"
-      }
-    },
-    {
-      "id": "73e7bbee1f53155010dc341b69ac",
-      "result": {
-        "status": "success",
-        "found": 100,
-        "inserted": 0,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached; unknown_dates=100"
-      }
-    },
-    {
-      "id": "4f0c0cbd0ddda6cc579749f7813d",
+      "id": "cad6c9f2576dd2af143567e610e3",
       "result": {
         "status": "success",
         "found": 30,
         "inserted": 0,
-        "message": "1 page(s), 30 unique item(s)"
+        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       }
     },
     {
-      "id": "404cdac92f0b8a48f80e086e86f1",
+      "id": "ced67fb8de120a2c2dcce160c07d",
       "result": {
         "status": "success",
-        "found": 25,
+        "found": 20,
         "inserted": 0,
-        "message": "1 page(s), 25 unique item(s)"
+        "message": "1 page(s), 20 unique item(s)"
       }
     },
     {
-      "id": "2dd3aabfba0109b26be93ac2cb0d",
+      "id": "f0ce0ac0c2d5fff18126e0c0562d",
       "result": {
         "status": "success",
-        "found": 4,
+        "found": 100,
         "inserted": 0,
-        "message": "1 page(s), 4 unique item(s)"
+        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+      }
+    },
+    {
+      "id": "2271a98fe28dbe6eff10e907bb82",
+      "result": {
+        "status": "success",
+        "found": 9,
+        "inserted": 0,
+        "message": "1 page(s), 9 unique item(s)"
+      }
+    },
+    {
+      "id": "b107d4252ea0aa97e2da71ff1ed0",
+      "result": {
+        "status": "error",
+        "found": 0,
+        "inserted": 0,
+        "message": "No valid items extracted; existing RSS was preserved"
+      }
+    },
+    {
+      "id": "63f21928026673f1b555b625b882",
+      "result": {
+        "status": "success",
+        "found": 50,
+        "inserted": 0,
+        "message": "1 page(s), 50 unique item(s); unknown_dates=4"
       }
     }
   ],
   "deferred": [
-    {
-      "id": "ced67fb8de120a2c2dcce160c07d",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "f0ce0ac0c2d5fff18126e0c0562d",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "2271a98fe28dbe6eff10e907bb82",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "b107d4252ea0aa97e2da71ff1ed0",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "63f21928026673f1b555b625b882",
-      "reason": "max_feeds"
-    },
     {
       "id": "e421960cd65285a070c5056b6d52",
       "reason": "max_feeds"
@@ -168,15 +148,23 @@
       "reason": "max_feeds"
     },
     {
+      "id": "75ed9b961c603c710d884a710e4c",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "050884e1881fdd777f12cc9cb14e",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "1fb675c7150057b0f6a08733bf33",
+      "reason": "max_feeds"
+    },
+    {
       "id": "cfc9ad34ec3112b741ae80f567a6",
       "reason": "max_feeds"
     },
     {
       "id": "8ec4c9da20a6ac465cf510ca03ee",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "cad6c9f2576dd2af143567e610e3",
       "reason": "max_feeds"
     },
     {
@@ -294,6 +282,10 @@
     {
       "id": "e5609c170149df3d5d17a41655cd",
       "reason": "max_feeds"
+    },
+    {
+      "id": "9ac0bd99916b794c2381b0dc4583",
+      "reason": "max_feeds"
     }
   ],
   "next_schedule": [
@@ -404,7 +396,7 @@
     },
     {
       "id": "f0ce0ac0c2d5fff18126e0c0562d",
-      "next_run": "2026-12-08T16:08:25+00:00",
+      "next_run": "2026-12-09T04:08:25+00:00",
       "schedule_phase_seconds": 14905
     },
     {
@@ -479,7 +471,7 @@
     },
     {
       "id": "ced67fb8de120a2c2dcce160c07d",
-      "next_run": "2026-12-08T16:00:00+00:00",
+      "next_run": "2026-12-09T04:00:00+00:00",
       "schedule_phase_seconds": 14400
     },
     {
@@ -519,7 +511,7 @@
     },
     {
       "id": "b107d4252ea0aa97e2da71ff1ed0",
-      "next_run": "2026-12-08T16:21:03+00:00",
+      "next_run": "2026-12-09T04:21:03+00:00",
       "schedule_phase_seconds": 15663
     },
     {
@@ -584,7 +576,7 @@
     },
     {
       "id": "cad6c9f2576dd2af143567e610e3",
-      "next_run": "2026-12-08T04:29:28+00:00",
+      "next_run": "2026-12-09T04:29:28+00:00",
       "schedule_phase_seconds": 16168
     },
     {
@@ -849,7 +841,7 @@
     },
     {
       "id": "63f21928026673f1b555b625b882",
-      "next_run": "2026-12-08T16:25:15+00:00",
+      "next_run": "2026-12-09T04:25:15+00:00",
       "schedule_phase_seconds": 15915
     },
     {
@@ -1039,7 +1031,7 @@
     },
     {
       "id": "2271a98fe28dbe6eff10e907bb82",
-      "next_run": "2026-12-08T16:16:50+00:00",
+      "next_run": "2026-12-09T04:16:50+00:00",
       "schedule_phase_seconds": 15410
     },
     {
@@ -1165,8 +1157,8 @@
     }
   ],
   "cooldowns": [],
-  "elapsed_seconds": 301.446,
+  "elapsed_seconds": 302.381,
   "input_db_unchanged": true,
-  "input_sha256": "f46285c4cfdca2e21ba5dcb9f11736848b6fb8c39a9e1900ffd1841a0fd02dfc",
-  "shadow_sha256": "d049de1ac1a2d0d8048d8ce59da3b539d035fff0a68b352012a236985766fe22"
+  "input_sha256": "20c9a37cd08cf4fb5656ddce51a140fe2927bca75ee49b0ce992428ffe5bda22",
+  "shadow_sha256": "532ebd1ab54c7316e3f9209cfd56adc5d30d39c9d77d1eec9ad8ef33d7ac99a8"
 }
