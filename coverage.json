@@ -734,8 +734,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "ce1637cba6137211a97fcfad09a3": {
-      "checked_at": "2026-12-08T06:00:52.613213+00:00",
-      "run_id": "47997845654",
+      "checked_at": "2026-12-08T13:47:20.102799+00:00",
+      "run_id": "48072720567",
       "result": {
         "status": "success",
         "found": 64,
@@ -1142,8 +1142,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "b0df736b3824c38c66fd391c5ad9": {
-      "checked_at": "2026-12-08T05:40:43.931925+00:00",
-      "run_id": "47995225978",
+      "checked_at": "2026-12-08T13:47:20.102799+00:00",
+      "run_id": "48072720567",
       "result": {
         "status": "success",
         "found": 9,
@@ -1274,12 +1274,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "f2ece936cef432e42b8a44a63cf1": {
-      "checked_at": "2026-12-08T05:40:43.931925+00:00",
-      "run_id": "47995225978",
+      "checked_at": "2026-12-08T13:47:20.102799+00:00",
+      "run_id": "48072720567",
       "result": {
         "status": "success",
         "found": 14,
-        "inserted": 1,
+        "inserted": 0,
         "message": "1 page(s), 14 unique item(s); unknown_dates=14"
       },
       "identity_preserved": true,
@@ -1430,8 +1430,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "81b5366df03ba7abccbddefaa2c7": {
-      "checked_at": "2026-12-07T13:23:06.309477+00:00",
-      "run_id": "47828636459",
+      "checked_at": "2026-12-08T13:47:20.102799+00:00",
+      "run_id": "48072720567",
       "result": {
         "status": "success",
         "found": 30,
@@ -1694,8 +1694,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a755db0f369cbd08ab4b12e52fdf": {
-      "checked_at": "2026-12-08T06:00:52.613213+00:00",
-      "run_id": "47997845654",
+      "checked_at": "2026-12-08T13:47:20.102799+00:00",
+      "run_id": "48072720567",
       "result": {
         "status": "success",
         "found": 8,
@@ -1730,8 +1730,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "fd4ad1f12d4c068a071c414b7cbf": {
-      "checked_at": "2026-12-08T06:00:52.613213+00:00",
-      "run_id": "47997845654",
+      "checked_at": "2026-12-08T13:47:20.102799+00:00",
+      "run_id": "48072720567",
       "result": {
         "status": "success",
         "found": 10,
