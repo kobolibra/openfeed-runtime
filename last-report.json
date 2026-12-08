@@ -3,76 +3,72 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "5da3521a22a8894df72b67f330c4",
-    "76364cbad3201ae85a5d2e48175f",
-    "dfcaa5891e52a9e629cf80c71289",
-    "936118451e7c30bce94e2b27eefe",
-    "c54068f31b1adb0688bb6a286a12",
-    "36432a931143c0ddfa4b6cae2f9e"
+    "95e725b193769096c522d509c8d2",
+    "3e5d5d28ba616b756241c0a1d5c1",
+    "fc2f83c3fe8d7855ee77bc5b1aae",
+    "8d3f0932248a8dba20382b54a3e2",
+    "07de956e60ce611abe2801aa6819",
+    "3e0edd5750433218436481c33691"
   ],
   "results": [
     {
-      "id": "5da3521a22a8894df72b67f330c4",
+      "id": "95e725b193769096c522d509c8d2",
       "result": {
         "status": "success",
-        "found": 6,
+        "found": 30,
         "inserted": 0,
-        "message": "1 page(s), 6 unique item(s); unknown_dates=6"
+        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       }
     },
     {
-      "id": "76364cbad3201ae85a5d2e48175f",
+      "id": "3e5d5d28ba616b756241c0a1d5c1",
       "result": {
         "status": "success",
-        "found": 15,
+        "found": 22,
         "inserted": 0,
-        "message": "1 page(s), 15 unique item(s); unknown_dates=15"
+        "message": "1 page(s), 22 unique item(s)"
       }
     },
     {
-      "id": "dfcaa5891e52a9e629cf80c71289",
+      "id": "fc2f83c3fe8d7855ee77bc5b1aae",
       "result": {
         "status": "success",
-        "found": 18,
+        "found": 36,
         "inserted": 0,
-        "message": "1 page(s), 18 unique item(s)"
+        "message": "1 page(s), 36 unique item(s); unknown_dates=36"
       }
     },
     {
-      "id": "936118451e7c30bce94e2b27eefe",
+      "id": "8d3f0932248a8dba20382b54a3e2",
       "result": {
         "status": "success",
         "found": 10,
         "inserted": 0,
-        "message": "1 page(s), 10 unique item(s)"
+        "message": ""
       }
     },
     {
-      "id": "c54068f31b1adb0688bb6a286a12",
+      "id": "07de956e60ce611abe2801aa6819",
       "result": {
         "status": "success",
-        "found": 4,
+        "found": 5,
         "inserted": 0,
-        "message": "1 page(s), 4 unique item(s)"
+        "message": "3 page(s), 5 unique item(s); extraction limit reached"
       }
     },
     {
-      "id": "36432a931143c0ddfa4b6cae2f9e",
+      "id": "3e0edd5750433218436481c33691",
       "result": {
         "status": "success",
-        "found": 19,
+        "found": 25,
         "inserted": 0,
-        "message": "1 page(s), 19 unique item(s); unknown_dates=19"
+        "message": "1 page(s), 25 unique item(s); unknown_dates=25"
       }
     }
   ],
   "deferred": [
     {
-      "id": "3e5d5d28ba616b756241c0a1d5c1",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "fc2f83c3fe8d7855ee77bc5b1aae",
+      "id": "e6ded12656af1d9314e2ff76a8a1",
       "reason": "max_feeds"
     },
     {
@@ -81,10 +77,6 @@
     },
     {
       "id": "8ec4c9da20a6ac465cf510ca03ee",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "95e725b193769096c522d509c8d2",
       "reason": "max_feeds"
     },
     {
@@ -208,7 +200,7 @@
     },
     {
       "id": "07de956e60ce611abe2801aa6819",
-      "next_run": "2026-12-08T23:38:56+00:00",
+      "next_run": "2026-12-09T11:38:56+00:00",
       "schedule_phase_seconds": 41936
     },
     {
@@ -323,7 +315,7 @@
     },
     {
       "id": "fc2f83c3fe8d7855ee77bc5b1aae",
-      "next_run": "2026-12-08T23:26:18+00:00",
+      "next_run": "2026-12-09T11:26:18+00:00",
       "schedule_phase_seconds": 41178
     },
     {
@@ -598,7 +590,7 @@
     },
     {
       "id": "8d3f0932248a8dba20382b54a3e2",
-      "next_run": "2026-12-08T23:34:44+00:00",
+      "next_run": "2026-12-09T11:34:44+00:00",
       "schedule_phase_seconds": 41684
     },
     {
@@ -738,7 +730,7 @@
     },
     {
       "id": "95e725b193769096c522d509c8d2",
-      "next_run": "2026-12-08T07:34:44+00:00",
+      "next_run": "2026-12-09T07:34:44+00:00",
       "schedule_phase_seconds": 27284
     },
     {
@@ -888,7 +880,7 @@
     },
     {
       "id": "3e0edd5750433218436481c33691",
-      "next_run": "2026-12-08T23:43:09+00:00",
+      "next_run": "2026-12-09T11:43:09+00:00",
       "schedule_phase_seconds": 42189
     },
     {
@@ -918,7 +910,7 @@
     },
     {
       "id": "3e5d5d28ba616b756241c0a1d5c1",
-      "next_run": "2026-12-08T23:17:53+00:00",
+      "next_run": "2026-12-09T11:17:53+00:00",
       "schedule_phase_seconds": 40673
     },
     {
@@ -1014,13 +1006,6 @@
   ],
   "recoveries": [
     {
-      "feed_id": "cfc9ad34ec3112b741ae80f567a6",
-      "cycle": 41590,
-      "failures": 1,
-      "not_before": "2026-12-08T16:18:25.557714+00:00",
-      "expires_at": "2026-12-08T23:51:34+00:00"
-    },
-    {
       "feed_id": "8ec4c9da20a6ac465cf510ca03ee",
       "cycle": 41591,
       "failures": 1,
@@ -1029,8 +1014,8 @@
     }
   ],
   "cooldowns": [],
-  "elapsed_seconds": 300.741,
+  "elapsed_seconds": 302.689,
   "input_db_unchanged": true,
-  "input_sha256": "81b135a78c51fd93a3aa82b3e6be5444fd5c59c8655fe68cb3d1582871dabe0a",
-  "shadow_sha256": "53abb30c1ffef0393c73a07b9bd1962f7d07449569a670694b91fe3564c860a8"
+  "input_sha256": "53abb30c1ffef0393c73a07b9bd1962f7d07449569a670694b91fe3564c860a8",
+  "shadow_sha256": "741704091b217867c2504ee2c9ffe816277b4a50c4e7a486052570b80e60a8ba"
 }
