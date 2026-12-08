@@ -3,25 +3,34 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "1fb675c7150057b0f6a08733bf33",
-    "772e3af9bb4db92095756ce4d940",
-    "082596eb0f11e08cd01ec0f6664c",
-    "5667928b6c41735f365c5d6d946b",
-    "e367743c892e462a0843d6125e91",
-    "a7627d5c8cc7e356db3cf8d3d11f"
+    "5da3521a22a8894df72b67f330c4",
+    "e54297981a0dc41c175aca45f9d8",
+    "ec6c0c383aa439816af5328b9426",
+    "f3aeed2b77be805012e0b45a2b4c",
+    "b0df736b3824c38c66fd391c5ad9",
+    "f2ece936cef432e42b8a44a63cf1"
   ],
   "results": [
     {
-      "id": "1fb675c7150057b0f6a08733bf33",
+      "id": "5da3521a22a8894df72b67f330c4",
       "result": {
         "status": "success",
-        "found": 16,
+        "found": 6,
         "inserted": 0,
-        "message": "1 page(s), 16 unique item(s)"
+        "message": "1 page(s), 6 unique item(s); unknown_dates=6"
       }
     },
     {
-      "id": "772e3af9bb4db92095756ce4d940",
+      "id": "e54297981a0dc41c175aca45f9d8",
+      "result": {
+        "status": "success",
+        "found": 96,
+        "inserted": 0,
+        "message": "1 page(s), 96 unique item(s)"
+      }
+    },
+    {
+      "id": "ec6c0c383aa439816af5328b9426",
       "result": {
         "status": "success",
         "found": 100,
@@ -30,63 +39,34 @@
       }
     },
     {
-      "id": "082596eb0f11e08cd01ec0f6664c",
+      "id": "f3aeed2b77be805012e0b45a2b4c",
       "result": {
         "status": "success",
-        "found": 4,
+        "found": 24,
         "inserted": 0,
-        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
+        "message": "1 page(s), 24 unique item(s)"
       }
     },
     {
-      "id": "5667928b6c41735f365c5d6d946b",
+      "id": "b0df736b3824c38c66fd391c5ad9",
       "result": {
         "status": "success",
         "found": 9,
         "inserted": 0,
-        "message": "1 page(s), 9 unique item(s)"
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
       }
     },
     {
-      "id": "e367743c892e462a0843d6125e91",
+      "id": "f2ece936cef432e42b8a44a63cf1",
       "result": {
         "status": "success",
-        "found": 10,
-        "inserted": 0,
-        "message": ""
-      }
-    },
-    {
-      "id": "a7627d5c8cc7e356db3cf8d3d11f",
-      "result": {
-        "status": "success",
-        "found": 100,
-        "inserted": 3,
-        "message": ""
+        "found": 14,
+        "inserted": 1,
+        "message": "1 page(s), 14 unique item(s); unknown_dates=14"
       }
     }
   ],
   "deferred": [
-    {
-      "id": "e54297981a0dc41c175aca45f9d8",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "ec6c0c383aa439816af5328b9426",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "f3aeed2b77be805012e0b45a2b4c",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "b0df736b3824c38c66fd391c5ad9",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "f2ece936cef432e42b8a44a63cf1",
-      "reason": "max_feeds"
-    },
     {
       "id": "a755db0f369cbd08ab4b12e52fdf",
       "reason": "max_feeds"
@@ -196,6 +176,10 @@
       "reason": "max_feeds"
     },
     {
+      "id": "dfcaa5891e52a9e629cf80c71289",
+      "reason": "max_feeds"
+    },
+    {
       "id": "936118451e7c30bce94e2b27eefe",
       "reason": "max_feeds"
     },
@@ -281,6 +265,10 @@
     },
     {
       "id": "1535321512999d4aafe5eaaadf4c",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "db44423d9c9c11a529bf77cca6fb",
       "reason": "max_feeds"
     },
     {
@@ -372,7 +360,15 @@
       "reason": "max_feeds"
     },
     {
-      "id": "5da3521a22a8894df72b67f330c4",
+      "id": "aa79d80f04758b239618ca451c3d",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "3a5915df96d8f9e31c307348f558",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "f1d1dcc47c44790edd8d92ce14c5",
       "reason": "max_feeds"
     },
     {
@@ -436,10 +432,6 @@
       "reason": "max_feeds"
     },
     {
-      "id": "dfcaa5891e52a9e629cf80c71289",
-      "reason": "max_feeds"
-    },
-    {
       "id": "08fe279c6ae8bead34f181910bc2",
       "reason": "max_feeds"
     },
@@ -493,10 +485,6 @@
     },
     {
       "id": "b38bc1a473f6f10e07bb88a7def2",
-      "reason": "max_feeds"
-    },
-    {
-      "id": "db44423d9c9c11a529bf77cca6fb",
       "reason": "max_feeds"
     },
     {
@@ -621,6 +609,14 @@
     },
     {
       "id": "150a9ada29a718a8350e24b5db48",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "ecbecdfc89c70e22710fef16c8f2",
+      "reason": "max_feeds"
+    },
+    {
+      "id": "d1beae3498463bcfe85cc730c54e",
       "reason": "max_feeds"
     }
   ],
@@ -857,7 +853,7 @@
     },
     {
       "id": "b0df736b3824c38c66fd391c5ad9",
-      "next_run": "2026-12-07T19:55:47+00:00",
+      "next_run": "2026-12-08T07:55:47+00:00",
       "schedule_phase_seconds": 28547
     },
     {
@@ -1022,7 +1018,7 @@
     },
     {
       "id": "ec6c0c383aa439816af5328b9426",
-      "next_run": "2026-12-07T19:43:09+00:00",
+      "next_run": "2026-12-08T07:43:09+00:00",
       "schedule_phase_seconds": 27789
     },
     {
@@ -1257,7 +1253,7 @@
     },
     {
       "id": "e54297981a0dc41c175aca45f9d8",
-      "next_run": "2026-12-07T19:38:56+00:00",
+      "next_run": "2026-12-08T07:38:56+00:00",
       "schedule_phase_seconds": 27536
     },
     {
@@ -1422,7 +1418,7 @@
     },
     {
       "id": "f3aeed2b77be805012e0b45a2b4c",
-      "next_run": "2026-12-07T19:47:22+00:00",
+      "next_run": "2026-12-08T07:47:22+00:00",
       "schedule_phase_seconds": 28042
     },
     {
@@ -1432,7 +1428,7 @@
     },
     {
       "id": "f2ece936cef432e42b8a44a63cf1",
-      "next_run": "2026-12-07T20:00:00+00:00",
+      "next_run": "2026-12-08T08:00:00+00:00",
       "schedule_phase_seconds": 28800
     },
     {
@@ -1442,7 +1438,7 @@
     },
     {
       "id": "5da3521a22a8894df72b67f330c4",
-      "next_run": "2026-12-07T19:22:06+00:00",
+      "next_run": "2026-12-08T07:22:06+00:00",
       "schedule_phase_seconds": 26526
     },
     {
@@ -1478,8 +1474,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 300.529,
+  "elapsed_seconds": 301.245,
   "input_db_unchanged": true,
-  "input_sha256": "55c6a2d7135a0fb7858f2a8ec8bbcfcdff5e4216cbd69fe43c0a691ea5902175",
-  "shadow_sha256": "c03b26963c8b9836d21d42893d98abf349c9cc5d70e153c9d955a3e6b9fb82b3"
+  "input_sha256": "d7e1e8d91ed2d44bab7890190924fdd2ff022348478620717b8fe7274ecd4ee8",
+  "shadow_sha256": "5ab77484a97551f455d538c974c0cdf9c35fbe4e391fb66bfc5be99a0da562e6"
 }
