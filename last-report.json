@@ -3,14 +3,43 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "772e3af9bb4db92095756ce4d940",
-    "082596eb0f11e08cd01ec0f6664c",
-    "5667928b6c41735f365c5d6d946b",
-    "e367743c892e462a0843d6125e91"
+    "5da3521a22a8894df72b67f330c4",
+    "a7627d5c8cc7e356db3cf8d3d11f",
+    "e54297981a0dc41c175aca45f9d8",
+    "ec6c0c383aa439816af5328b9426",
+    "f3aeed2b77be805012e0b45a2b4c",
+    "95e725b193769096c522d509c8d2"
   ],
   "results": [
     {
-      "id": "772e3af9bb4db92095756ce4d940",
+      "id": "5da3521a22a8894df72b67f330c4",
+      "result": {
+        "status": "success",
+        "found": 6,
+        "inserted": 0,
+        "message": "1 page(s), 6 unique item(s); unknown_dates=6"
+      }
+    },
+    {
+      "id": "a7627d5c8cc7e356db3cf8d3d11f",
+      "result": {
+        "status": "success",
+        "found": 100,
+        "inserted": 1,
+        "message": ""
+      }
+    },
+    {
+      "id": "e54297981a0dc41c175aca45f9d8",
+      "result": {
+        "status": "success",
+        "found": 96,
+        "inserted": 0,
+        "message": "1 page(s), 96 unique item(s)"
+      }
+    },
+    {
+      "id": "ec6c0c383aa439816af5328b9426",
       "result": {
         "status": "success",
         "found": 100,
@@ -19,39 +48,25 @@
       }
     },
     {
-      "id": "082596eb0f11e08cd01ec0f6664c",
+      "id": "f3aeed2b77be805012e0b45a2b4c",
       "result": {
         "status": "success",
-        "found": 4,
+        "found": 24,
         "inserted": 0,
-        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
+        "message": "1 page(s), 24 unique item(s)"
       }
     },
     {
-      "id": "5667928b6c41735f365c5d6d946b",
+      "id": "95e725b193769096c522d509c8d2",
       "result": {
         "status": "success",
-        "found": 9,
+        "found": 30,
         "inserted": 0,
-        "message": "1 page(s), 9 unique item(s)"
-      }
-    },
-    {
-      "id": "e367743c892e462a0843d6125e91",
-      "result": {
-        "status": "success",
-        "found": 10,
-        "inserted": 0,
-        "message": ""
+        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       }
     }
   ],
-  "deferred": [
-    {
-      "id": "5da3521a22a8894df72b67f330c4",
-      "reason": "domain_start_gap"
-    }
-  ],
+  "deferred": [],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -450,7 +465,7 @@
     },
     {
       "id": "ec6c0c383aa439816af5328b9426",
-      "next_run": "2026-12-09T19:43:09+00:00",
+      "next_run": "2026-12-10T07:43:09+00:00",
       "schedule_phase_seconds": 27789
     },
     {
@@ -630,7 +645,7 @@
     },
     {
       "id": "95e725b193769096c522d509c8d2",
-      "next_run": "2026-12-09T19:34:44+00:00",
+      "next_run": "2026-12-10T07:34:44+00:00",
       "schedule_phase_seconds": 27284
     },
     {
@@ -685,12 +700,12 @@
     },
     {
       "id": "e54297981a0dc41c175aca45f9d8",
-      "next_run": "2026-12-09T19:38:56+00:00",
+      "next_run": "2026-12-10T07:38:56+00:00",
       "schedule_phase_seconds": 27536
     },
     {
       "id": "a7627d5c8cc7e356db3cf8d3d11f",
-      "next_run": "2026-12-09T19:30:31+00:00",
+      "next_run": "2026-12-10T07:30:31+00:00",
       "schedule_phase_seconds": 27031
     },
     {
@@ -850,7 +865,7 @@
     },
     {
       "id": "f3aeed2b77be805012e0b45a2b4c",
-      "next_run": "2026-12-09T19:47:22+00:00",
+      "next_run": "2026-12-10T07:47:22+00:00",
       "schedule_phase_seconds": 28042
     },
     {
@@ -870,7 +885,7 @@
     },
     {
       "id": "5da3521a22a8894df72b67f330c4",
-      "next_run": "2026-12-09T19:22:06+00:00",
+      "next_run": "2026-12-10T07:22:06+00:00",
       "schedule_phase_seconds": 26526
     },
     {
@@ -906,8 +921,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 180.949,
+  "elapsed_seconds": 302.426,
   "input_db_unchanged": true,
-  "input_sha256": "f6a1faacb00e7c4abf13a929962a0abd83e6da9f70489f83e5a1e397cc42c007",
-  "shadow_sha256": "23a756d6ca47fed9979f99e2fe550679dce7df83c79c27d10fe25e0f94e0df43"
+  "input_sha256": "227fa90798dd21286ee70af8bf129aa8be44e818b4e5abfae1e2e91b3c54fecb",
+  "shadow_sha256": "2271dd98166e12a8e744cc4493981ac5cc302fb32fffef1e32aaf50a365bbcd2"
 }
