@@ -434,12 +434,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "772e3af9bb4db92095756ce4d940": {
-      "checked_at": "2026-12-08T21:14:23.441288+00:00",
-      "run_id": "48161560790",
+      "checked_at": "2026-12-09T07:23:33.111386+00:00",
+      "run_id": "48250597537",
       "result": {
         "status": "success",
         "found": 100,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 100 unique item(s); extraction limit reached"
       },
       "identity_preserved": true,
@@ -914,8 +914,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "daeca82106f08a77d568b70c11cb": {
-      "checked_at": "2026-12-08T19:53:24.665538+00:00",
-      "run_id": "48145947895",
+      "checked_at": "2026-12-09T07:23:33.111386+00:00",
+      "run_id": "48250597537",
       "result": {
         "status": "success",
         "found": 8,
@@ -1862,8 +1862,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1fb675c7150057b0f6a08733bf33": {
-      "checked_at": "2026-12-08T20:54:12.201294+00:00",
-      "run_id": "48157703303",
+      "checked_at": "2026-12-09T07:23:33.111386+00:00",
+      "run_id": "48250597537",
       "result": {
         "status": "success",
         "found": 16,
@@ -1874,8 +1874,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "5667928b6c41735f365c5d6d946b": {
-      "checked_at": "2026-12-08T21:14:23.441288+00:00",
-      "run_id": "48161560790",
+      "checked_at": "2026-12-09T07:23:33.111386+00:00",
+      "run_id": "48250597537",
       "result": {
         "status": "success",
         "found": 9,
@@ -1922,8 +1922,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "d30386f6fe165ba7b2acc2d1985d": {
-      "checked_at": "2026-12-08T19:32:58.457610+00:00",
-      "run_id": "48141944729",
+      "checked_at": "2026-12-09T07:23:33.111386+00:00",
+      "run_id": "48250597537",
       "result": {
         "status": "success",
         "found": 0,
