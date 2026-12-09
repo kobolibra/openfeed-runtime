@@ -3,58 +3,60 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "811d717a73c0b4bbe48616d78842",
-    "3a5915df96d8f9e31c307348f558",
-    "f1d1dcc47c44790edd8d92ce14c5",
-    "1ff79b2b49af40183397003d1e6a"
+    "36a875f2330c7b86f1bab851a010",
+    "4401a5b18d5dd07acc8ee80b9a65",
+    "d16e70f789387258e7baf6d59226",
+    "44ce86be10e4f2dafe8b6ee1e56f",
+    "4dbaf2d54515c1b11a1d67f65c2d"
   ],
   "results": [
     {
-      "id": "811d717a73c0b4bbe48616d78842",
+      "id": "36a875f2330c7b86f1bab851a010",
       "result": {
         "status": "success",
-        "found": 28,
+        "found": 17,
         "inserted": 0,
-        "message": "1 page(s), 28 unique item(s); unknown_dates=28"
+        "message": "1 page(s), 17 unique item(s); unknown_dates=17"
       }
     },
     {
-      "id": "3a5915df96d8f9e31c307348f558",
-      "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "Upstream HTTP 403"
-      }
-    },
-    {
-      "id": "f1d1dcc47c44790edd8d92ce14c5",
-      "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "Upstream HTTP 403"
-      }
-    },
-    {
-      "id": "1ff79b2b49af40183397003d1e6a",
+      "id": "4401a5b18d5dd07acc8ee80b9a65",
       "result": {
         "status": "success",
-        "found": 30,
-        "inserted": 3,
-        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
+        "found": 72,
+        "inserted": 0,
+        "message": "1 page(s), 72 unique item(s)"
+      }
+    },
+    {
+      "id": "d16e70f789387258e7baf6d59226",
+      "result": {
+        "status": "success",
+        "found": 19,
+        "inserted": 0,
+        "message": "1 page(s), 19 unique item(s)"
+      }
+    },
+    {
+      "id": "44ce86be10e4f2dafe8b6ee1e56f",
+      "result": {
+        "status": "success",
+        "found": 9,
+        "inserted": 0,
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
+      }
+    },
+    {
+      "id": "4dbaf2d54515c1b11a1d67f65c2d",
+      "result": {
+        "status": "success",
+        "found": 0,
+        "inserted": 0,
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
     }
   ],
   "deferred": [
-    {
-      "id": "36a875f2330c7b86f1bab851a010",
-      "reason": "domain_start_gap"
-    },
-    {
-      "id": "4dbaf2d54515c1b11a1d67f65c2d",
-      "reason": "domain_start_gap"
-    },
     {
       "id": "359aa798df9f6a2148c28e65cba3",
       "reason": "domain_start_gap"
@@ -97,6 +99,10 @@
     },
     {
       "id": "db5c13189d63d70687632e3589ae",
+      "reason": "domain_start_gap"
+    },
+    {
+      "id": "5d0fcb5517e78d2e0d9d3da9ac8b",
       "reason": "domain_start_gap"
     }
   ],
@@ -153,7 +159,7 @@
     },
     {
       "id": "4dbaf2d54515c1b11a1d67f65c2d",
-      "next_run": "2026-12-09T03:22:06+00:00",
+      "next_run": "2026-12-09T15:22:06+00:00",
       "schedule_phase_seconds": 12126
     },
     {
@@ -238,7 +244,7 @@
     },
     {
       "id": "44ce86be10e4f2dafe8b6ee1e56f",
-      "next_run": "2026-12-09T05:49:28+00:00",
+      "next_run": "2026-12-09T17:49:28+00:00",
       "schedule_phase_seconds": 20968
     },
     {
@@ -588,7 +594,7 @@
     },
     {
       "id": "d16e70f789387258e7baf6d59226",
-      "next_run": "2026-12-09T05:45:15+00:00",
+      "next_run": "2026-12-09T17:45:15+00:00",
       "schedule_phase_seconds": 20715
     },
     {
@@ -603,7 +609,7 @@
     },
     {
       "id": "4401a5b18d5dd07acc8ee80b9a65",
-      "next_run": "2026-12-09T05:41:03+00:00",
+      "next_run": "2026-12-09T17:41:03+00:00",
       "schedule_phase_seconds": 20463
     },
     {
@@ -663,7 +669,7 @@
     },
     {
       "id": "36a875f2330c7b86f1bab851a010",
-      "next_run": "2026-12-09T03:05:15+00:00",
+      "next_run": "2026-12-09T15:05:15+00:00",
       "schedule_phase_seconds": 11115
     },
     {
@@ -954,8 +960,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.278,
+  "elapsed_seconds": 302.158,
   "input_db_unchanged": true,
-  "input_sha256": "e0d64c21c3bab79cfa603f29943ffa364708e5463aafb4fe5c02bfaf9ad7a4d5",
-  "shadow_sha256": "b594cf850caba641404e5957b83c5bf76b550233a8cee05e5c061dbdff8276f0"
+  "input_sha256": "24ec6011857146a20eb31d4d6d3e07f0675d83bdab6ddeb42528e064cfd863fc",
+  "shadow_sha256": "b2986aa433a9f1d4c08c4ef1deeec52213c04bc8f653edb5c13717e839a98398"
 }
