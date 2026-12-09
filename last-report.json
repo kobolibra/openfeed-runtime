@@ -3,68 +3,50 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "d30386f6fe165ba7b2acc2d1985d",
-    "1fb675c7150057b0f6a08733bf33",
-    "772e3af9bb4db92095756ce4d940",
-    "5667928b6c41735f365c5d6d946b",
-    "daeca82106f08a77d568b70c11cb"
+    "ecbecdfc89c70e22710fef16c8f2",
+    "e367743c892e462a0843d6125e91",
+    "a7627d5c8cc7e356db3cf8d3d11f",
+    "d1beae3498463bcfe85cc730c54e"
   ],
   "results": [
     {
-      "id": "d30386f6fe165ba7b2acc2d1985d",
+      "id": "ecbecdfc89c70e22710fef16c8f2",
+      "result": {
+        "status": "success",
+        "found": 10,
+        "inserted": 0,
+        "message": "1 page(s), 10 unique item(s); unknown_dates=10"
+      }
+    },
+    {
+      "id": "e367743c892e462a0843d6125e91",
+      "result": {
+        "status": "success",
+        "found": 10,
+        "inserted": 0,
+        "message": ""
+      }
+    },
+    {
+      "id": "a7627d5c8cc7e356db3cf8d3d11f",
+      "result": {
+        "status": "success",
+        "found": 100,
+        "inserted": 0,
+        "message": ""
+      }
+    },
+    {
+      "id": "d1beae3498463bcfe85cc730c54e",
       "result": {
         "status": "success",
         "found": 0,
         "inserted": 0,
         "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
-    },
-    {
-      "id": "1fb675c7150057b0f6a08733bf33",
-      "result": {
-        "status": "success",
-        "found": 16,
-        "inserted": 0,
-        "message": "1 page(s), 16 unique item(s)"
-      }
-    },
-    {
-      "id": "772e3af9bb4db92095756ce4d940",
-      "result": {
-        "status": "success",
-        "found": 100,
-        "inserted": 1,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached"
-      }
-    },
-    {
-      "id": "5667928b6c41735f365c5d6d946b",
-      "result": {
-        "status": "success",
-        "found": 9,
-        "inserted": 0,
-        "message": "1 page(s), 9 unique item(s)"
-      }
-    },
-    {
-      "id": "daeca82106f08a77d568b70c11cb",
-      "result": {
-        "status": "success",
-        "found": 8,
-        "inserted": 0,
-        "message": "1 page(s), 8 unique item(s); unknown_dates=8"
-      }
     }
   ],
   "deferred": [
-    {
-      "id": "ecbecdfc89c70e22710fef16c8f2",
-      "reason": "domain_start_gap"
-    },
-    {
-      "id": "d1beae3498463bcfe85cc730c54e",
-      "reason": "domain_start_gap"
-    },
     {
       "id": "db5c13189d63d70687632e3589ae",
       "reason": "domain_start_gap"
@@ -95,6 +77,14 @@
     },
     {
       "id": "082596eb0f11e08cd01ec0f6664c",
+      "reason": "domain_start_gap"
+    },
+    {
+      "id": "5da3521a22a8894df72b67f330c4",
+      "reason": "domain_start_gap"
+    },
+    {
+      "id": "95e725b193769096c522d509c8d2",
       "reason": "domain_start_gap"
     }
   ],
@@ -176,7 +166,7 @@
     },
     {
       "id": "d1beae3498463bcfe85cc730c54e",
-      "next_run": "2026-12-09T05:24:12+00:00",
+      "next_run": "2026-12-09T17:24:12+00:00",
       "schedule_phase_seconds": 19452
     },
     {
@@ -266,7 +256,7 @@
     },
     {
       "id": "e367743c892e462a0843d6125e91",
-      "next_run": "2026-12-09T07:26:18+00:00",
+      "next_run": "2026-12-09T19:26:18+00:00",
       "schedule_phase_seconds": 26778
     },
     {
@@ -686,7 +676,7 @@
     },
     {
       "id": "ecbecdfc89c70e22710fef16c8f2",
-      "next_run": "2026-12-09T05:20:00+00:00",
+      "next_run": "2026-12-09T17:20:00+00:00",
       "schedule_phase_seconds": 19200
     },
     {
@@ -736,7 +726,7 @@
     },
     {
       "id": "a7627d5c8cc7e356db3cf8d3d11f",
-      "next_run": "2026-12-09T07:30:31+00:00",
+      "next_run": "2026-12-09T19:30:31+00:00",
       "schedule_phase_seconds": 27031
     },
     {
@@ -952,8 +942,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 301.729,
+  "elapsed_seconds": 302.251,
   "input_db_unchanged": true,
-  "input_sha256": "4602c4578cc83925e4856e6fc12a4d6166b47e9f0ded99c68dae7f2d9e9af927",
-  "shadow_sha256": "910aa5191bb71a248692587bf565e2354adaececd83555d3a76307d5e56913f9"
+  "input_sha256": "910aa5191bb71a248692587bf565e2354adaececd83555d3a76307d5e56913f9",
+  "shadow_sha256": "e6d67a44b5b7ceb5c850e5ea8e7210bdd71c094a8f83b0ff452c29f0c073e27a"
 }
