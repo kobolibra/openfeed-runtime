@@ -541,8 +541,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "139a43ef9fbf25faac5eb96b0dea": {
-      "checked_at": "2026-12-10T09:06:34.811656+00:00",
-      "run_id": "48509958995",
+      "checked_at": "2026-12-10T21:15:26.564401+00:00",
+      "run_id": "48648338840",
       "result": {
         "status": "success",
         "found": 9,
@@ -577,8 +577,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "e182f39fee8d45ac923dcddfd7a1": {
-      "checked_at": "2026-12-10T09:24:43.678265+00:00",
-      "run_id": "48513423896",
+      "checked_at": "2026-12-10T21:15:26.564401+00:00",
+      "run_id": "48648338840",
       "result": {
         "status": "success",
         "found": 3,
@@ -769,8 +769,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "24ba3f8f2edd5be1043e25cdd271": {
-      "checked_at": "2026-12-10T09:06:34.811656+00:00",
-      "run_id": "48509958995",
+      "checked_at": "2026-12-10T21:15:26.564401+00:00",
+      "run_id": "48648338840",
       "result": {
         "status": "success",
         "found": 24,
@@ -841,13 +841,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "f3aeed2b77be805012e0b45a2b4c": {
-      "checked_at": "2026-12-10T20:16:47.525204+00:00",
-      "run_id": "48636643545",
+      "checked_at": "2026-12-10T21:15:26.564401+00:00",
+      "run_id": "48648338840",
       "result": {
         "status": "error",
         "found": 0,
         "inserted": 0,
-        "message": "Upstream HTTP 503"
+        "message": "No valid items extracted; existing RSS was preserved"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -1129,12 +1129,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "156b020c6e4752ed8004b4b8e39d": {
-      "checked_at": "2026-12-10T09:24:43.678265+00:00",
-      "run_id": "48513423896",
+      "checked_at": "2026-12-10T21:15:26.564401+00:00",
+      "run_id": "48648338840",
       "result": {
         "status": "success",
         "found": 16,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 16 unique item(s)"
       },
       "identity_preserved": true,
