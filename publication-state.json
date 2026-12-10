@@ -1,14 +1,8 @@
 {
-  "slot": "2026-12-10T20",
+  "slot": "2026-12-10T21",
   "timezone": "Asia/Shanghai",
-  "result": "complete",
-  "at": "2026-12-10T12:07:16.095251+00:00",
-  "candidate_sha256": "7f246fd06b1e16ec95a66eaf4dedff0a9daf84e69caa68343fec5b8c63828bec",
-  "origin_slot": "2026-12-10T20",
-  "public_commit": "d2c2ce9456db69fa50bb29909c82a1c06ef29553",
-  "pages": {
-    "status": "built",
-    "commit": "d2c2ce9456db69fa50bb29909c82a1c06ef29553"
-  },
-  "completed_at": "2026-12-10T12:07:49.550173+00:00"
+  "result": "attempt_reserved",
+  "at": "2026-12-10T13:09:14.262962+00:00",
+  "candidate_sha256": "cc1d5716d56bee69990805231919393f039c2fe1954fe9aac45a68d6a3e29d11",
+  "origin_slot": "2026-12-10T21"
 }

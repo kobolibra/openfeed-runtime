@@ -973,12 +973,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a5108315a70ff1a860a0d4658bbf": {
-      "checked_at": "2026-12-10T00:58:06.952327+00:00",
-      "run_id": "48443526418",
+      "checked_at": "2026-12-10T13:09:14.261685+00:00",
+      "run_id": "48552013834",
       "result": {
         "status": "success",
         "found": 10,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 10 unique item(s)"
       },
       "identity_preserved": true,
@@ -1177,8 +1177,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cfc9ad34ec3112b741ae80f567a6": {
-      "checked_at": "2026-12-10T12:28:23.854290+00:00",
-      "run_id": "48544895494",
+      "checked_at": "2026-12-10T13:09:14.261685+00:00",
+      "run_id": "48552013834",
       "result": {
         "status": "error",
         "found": 0,
@@ -1201,8 +1201,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a25735e917d28eb8a649da05c3d3": {
-      "checked_at": "2026-12-10T01:17:39.655205+00:00",
-      "run_id": "48446429747",
+      "checked_at": "2026-12-10T13:09:14.261685+00:00",
+      "run_id": "48552013834",
       "result": {
         "status": "success",
         "found": 0,
@@ -1525,8 +1525,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "41d44ad61ae9532e31a558482fb3": {
-      "checked_at": "2026-12-10T00:58:06.952327+00:00",
-      "run_id": "48443526418",
+      "checked_at": "2026-12-10T13:09:14.261685+00:00",
+      "run_id": "48552013834",
       "result": {
         "status": "success",
         "found": 41,
@@ -1549,8 +1549,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cae3ecc842cffe49c3a31b612f18": {
-      "checked_at": "2026-12-10T01:17:39.655205+00:00",
-      "run_id": "48446429747",
+      "checked_at": "2026-12-10T13:09:14.261685+00:00",
+      "run_id": "48552013834",
       "result": {
         "status": "success",
         "found": 9,

@@ -3,60 +3,65 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "263e0efaca3a799363c747ea1e13",
-    "ee2655e0114c7edee2f5c3537da0",
-    "c556cd117ca5011e45b89fdf179e",
-    "481313cd60acb1458d4ae5393671",
-    "343af68382688b03fd58668ef927"
+    "41d44ad61ae9532e31a558482fb3",
+    "a5108315a70ff1a860a0d4658bbf",
+    "cae3ecc842cffe49c3a31b612f18",
+    "a25735e917d28eb8a649da05c3d3",
+    "cfc9ad34ec3112b741ae80f567a6"
   ],
   "results": [
     {
-      "id": "263e0efaca3a799363c747ea1e13",
+      "id": "41d44ad61ae9532e31a558482fb3",
       "result": {
         "status": "success",
-        "found": 30,
+        "found": 41,
         "inserted": 0,
-        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
+        "message": "1 page(s), 41 unique item(s)"
       }
     },
     {
-      "id": "ee2655e0114c7edee2f5c3537da0",
+      "id": "a5108315a70ff1a860a0d4658bbf",
       "result": {
         "status": "success",
-        "found": 8,
-        "inserted": 0,
-        "message": "1 page(s), 8 unique item(s); unknown_dates=8"
+        "found": 10,
+        "inserted": 1,
+        "message": "1 page(s), 10 unique item(s)"
       }
     },
     {
-      "id": "c556cd117ca5011e45b89fdf179e",
+      "id": "cae3ecc842cffe49c3a31b612f18",
       "result": {
         "status": "success",
         "found": 9,
         "inserted": 0,
-        "message": "1 page(s), 9 unique item(s)"
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
       }
     },
     {
-      "id": "481313cd60acb1458d4ae5393671",
+      "id": "a25735e917d28eb8a649da05c3d3",
       "result": {
         "status": "success",
-        "found": 46,
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 46 unique item(s)"
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
     },
     {
-      "id": "343af68382688b03fd58668ef927",
+      "id": "cfc9ad34ec3112b741ae80f567a6",
       "result": {
-        "status": "success",
-        "found": 2,
+        "status": "error",
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 2 unique item(s); unknown_dates=2"
+        "message": "Upstream connection failed: dns_resolution (ClientConnectorDNSError)"
       }
     }
   ],
-  "deferred": [],
+  "deferred": [
+    {
+      "id": "81b5366df03ba7abccbddefaa2c7",
+      "reason": "domain_start_gap"
+    }
+  ],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -90,7 +95,7 @@
     },
     {
       "id": "a25735e917d28eb8a649da05c3d3",
-      "next_run": "2026-12-10T12:58:56+00:00",
+      "next_run": "2026-12-11T00:58:56+00:00",
       "schedule_phase_seconds": 3536
     },
     {
@@ -325,7 +330,7 @@
     },
     {
       "id": "a5108315a70ff1a860a0d4658bbf",
-      "next_run": "2026-12-10T12:50:31+00:00",
+      "next_run": "2026-12-11T00:50:31+00:00",
       "schedule_phase_seconds": 3031
     },
     {
@@ -435,7 +440,7 @@
     },
     {
       "id": "41d44ad61ae9532e31a558482fb3",
-      "next_run": "2026-12-10T12:46:18+00:00",
+      "next_run": "2026-12-11T00:46:18+00:00",
       "schedule_phase_seconds": 2778
     },
     {
@@ -605,7 +610,7 @@
     },
     {
       "id": "cae3ecc842cffe49c3a31b612f18",
-      "next_run": "2026-12-10T12:54:44+00:00",
+      "next_run": "2026-12-11T00:54:44+00:00",
       "schedule_phase_seconds": 3284
     },
     {
@@ -909,18 +914,10 @@
       "schedule_phase_seconds": 17684
     }
   ],
-  "recoveries": [
-    {
-      "feed_id": "cfc9ad34ec3112b741ae80f567a6",
-      "cycle": 41594,
-      "failures": 2,
-      "not_before": "2026-12-10T13:02:15.083327+00:00",
-      "expires_at": "2026-12-10T23:51:34+00:00"
-    }
-  ],
+  "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.146,
+  "elapsed_seconds": 243.562,
   "input_db_unchanged": true,
-  "input_sha256": "8513985c52fc1c4757ddc9a66f648b1a6e9dae2b1ac2e13cb890738899e98b09",
-  "shadow_sha256": "6282523e09aad9983ae51e51904c5f8bb9c3558ce6a8ac4d75313f579bc1d7ea"
+  "input_sha256": "6282523e09aad9983ae51e51904c5f8bb9c3558ce6a8ac4d75313f579bc1d7ea",
+  "shadow_sha256": "cc1d5716d56bee69990805231919393f039c2fe1954fe9aac45a68d6a3e29d11"
 }
