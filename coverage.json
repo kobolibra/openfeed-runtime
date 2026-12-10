@@ -385,8 +385,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "c54068f31b1adb0688bb6a286a12": {
-      "checked_at": "2026-12-10T11:26:30.793209+00:00",
-      "run_id": "48534579325",
+      "checked_at": "2026-12-10T23:19:18.287089+00:00",
+      "run_id": "48670058093",
       "result": {
         "status": "success",
         "found": 4,
@@ -505,12 +505,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "936118451e7c30bce94e2b27eefe": {
-      "checked_at": "2026-12-10T11:08:28.562263+00:00",
-      "run_id": "48531063900",
+      "checked_at": "2026-12-10T23:19:18.287089+00:00",
+      "run_id": "48670058093",
       "result": {
         "status": "success",
         "found": 10,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 10 unique item(s)"
       },
       "identity_preserved": true,
@@ -661,8 +661,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "36432a931143c0ddfa4b6cae2f9e": {
-      "checked_at": "2026-12-10T11:26:30.793209+00:00",
-      "run_id": "48534579325",
+      "checked_at": "2026-12-10T23:19:18.287089+00:00",
+      "run_id": "48670058093",
       "result": {
         "status": "success",
         "found": 19,
@@ -829,12 +829,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "08fe279c6ae8bead34f181910bc2": {
-      "checked_at": "2026-12-10T11:08:28.562263+00:00",
-      "run_id": "48531063900",
+      "checked_at": "2026-12-10T23:19:18.287089+00:00",
+      "run_id": "48670058093",
       "result": {
         "status": "success",
         "found": 15,
-        "inserted": 1,
+        "inserted": 0,
         "message": "1 page(s), 15 unique item(s); unknown_dates=15"
       },
       "identity_preserved": true,
@@ -1261,8 +1261,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "699220e8404ce3dbb1ed996edbcc": {
-      "checked_at": "2026-12-10T11:26:30.793209+00:00",
-      "run_id": "48534579325",
+      "checked_at": "2026-12-10T23:19:18.287089+00:00",
+      "run_id": "48670058093",
       "result": {
         "status": "success",
         "found": 5,
