@@ -157,8 +157,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "863ca92d5a2e922b14611890e3a0": {
-      "checked_at": "2026-12-10T04:41:40.964559+00:00",
-      "run_id": "48473133028",
+      "checked_at": "2026-12-10T16:33:18.680276+00:00",
+      "run_id": "48592724518",
       "result": {
         "status": "success",
         "found": 16,
@@ -697,8 +697,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "b107d4252ea0aa97e2da71ff1ed0": {
-      "checked_at": "2026-12-10T04:41:40.964559+00:00",
-      "run_id": "48473133028",
+      "checked_at": "2026-12-10T16:33:18.680276+00:00",
+      "run_id": "48592724518",
       "result": {
         "status": "error",
         "found": 0,
@@ -757,13 +757,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "63f21928026673f1b555b625b882": {
-      "checked_at": "2026-12-10T04:41:40.964559+00:00",
-      "run_id": "48473133028",
+      "checked_at": "2026-12-10T16:33:18.680276+00:00",
+      "run_id": "48592724518",
       "result": {
-        "status": "success",
-        "found": 50,
+        "status": "error",
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 50 unique item(s); unknown_dates=4"
+        "message": "Upstream connection failed: timeout (TimeoutError)"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -1573,8 +1573,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "2271a98fe28dbe6eff10e907bb82": {
-      "checked_at": "2026-12-10T04:22:44.025391+00:00",
-      "run_id": "48470560527",
+      "checked_at": "2026-12-10T16:33:18.680276+00:00",
+      "run_id": "48592724518",
       "result": {
         "status": "success",
         "found": 9,
@@ -1633,12 +1633,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "f0ce0ac0c2d5fff18126e0c0562d": {
-      "checked_at": "2026-12-10T04:22:44.025391+00:00",
-      "run_id": "48470560527",
+      "checked_at": "2026-12-10T16:33:18.680276+00:00",
+      "run_id": "48592724518",
       "result": {
         "status": "success",
         "found": 100,
-        "inserted": 5,
+        "inserted": 2,
         "message": "1 page(s), 100 unique item(s); extraction limit reached"
       },
       "identity_preserved": true,
