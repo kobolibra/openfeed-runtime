@@ -3,47 +3,48 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "a7627d5c8cc7e356db3cf8d3d11f",
-    "95e725b193769096c522d509c8d2",
-    "e54297981a0dc41c175aca45f9d8",
-    "ec6c0c383aa439816af5328b9426",
-    "f3aeed2b77be805012e0b45a2b4c"
+    "8e0482e5b14d62a7eb44e554e981",
+    "b0df736b3824c38c66fd391c5ad9",
+    "f2ece936cef432e42b8a44a63cf1",
+    "a755db0f369cbd08ab4b12e52fdf",
+    "f3aeed2b77be805012e0b45a2b4c",
+    "2de645ce3f85b2c6bae4c65ee4ed"
   ],
   "results": [
     {
-      "id": "a7627d5c8cc7e356db3cf8d3d11f",
+      "id": "8e0482e5b14d62a7eb44e554e981",
       "result": {
         "status": "success",
-        "found": 100,
-        "inserted": 2,
-        "message": ""
+        "found": 2,
+        "inserted": 0,
+        "message": "1 page(s), 2 unique item(s); unknown_dates=2"
       }
     },
     {
-      "id": "95e725b193769096c522d509c8d2",
+      "id": "b0df736b3824c38c66fd391c5ad9",
       "result": {
         "status": "success",
-        "found": 30,
+        "found": 9,
         "inserted": 0,
-        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
       }
     },
     {
-      "id": "e54297981a0dc41c175aca45f9d8",
+      "id": "f2ece936cef432e42b8a44a63cf1",
       "result": {
         "status": "success",
-        "found": 96,
+        "found": 14,
         "inserted": 0,
-        "message": "1 page(s), 96 unique item(s)"
+        "message": "1 page(s), 14 unique item(s); unknown_dates=14"
       }
     },
     {
-      "id": "ec6c0c383aa439816af5328b9426",
+      "id": "a755db0f369cbd08ab4b12e52fdf",
       "result": {
         "status": "success",
-        "found": 100,
+        "found": 8,
         "inserted": 0,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+        "message": "1 page(s), 8 unique item(s)"
       }
     },
     {
@@ -53,6 +54,15 @@
         "found": 0,
         "inserted": 0,
         "message": "Upstream HTTP 503"
+      }
+    },
+    {
+      "id": "2de645ce3f85b2c6bae4c65ee4ed",
+      "result": {
+        "status": "success",
+        "found": 16,
+        "inserted": 0,
+        "message": "1 page(s), 16 unique item(s); unknown_dates=16"
       }
     }
   ],
@@ -155,7 +165,7 @@
     },
     {
       "id": "a755db0f369cbd08ab4b12e52fdf",
-      "next_run": "2026-12-10T20:04:12+00:00",
+      "next_run": "2026-12-11T08:04:12+00:00",
       "schedule_phase_seconds": 29052
     },
     {
@@ -290,7 +300,7 @@
     },
     {
       "id": "b0df736b3824c38c66fd391c5ad9",
-      "next_run": "2026-12-10T19:55:47+00:00",
+      "next_run": "2026-12-11T07:55:47+00:00",
       "schedule_phase_seconds": 28547
     },
     {
@@ -340,7 +350,7 @@
     },
     {
       "id": "8e0482e5b14d62a7eb44e554e981",
-      "next_run": "2026-12-10T19:51:34+00:00",
+      "next_run": "2026-12-11T07:51:34+00:00",
       "schedule_phase_seconds": 28294
     },
     {
@@ -625,7 +635,7 @@
     },
     {
       "id": "2de645ce3f85b2c6bae4c65ee4ed",
-      "next_run": "2026-12-10T20:08:25+00:00",
+      "next_run": "2026-12-11T08:08:25+00:00",
       "schedule_phase_seconds": 29305
     },
     {
@@ -865,7 +875,7 @@
     },
     {
       "id": "f2ece936cef432e42b8a44a63cf1",
-      "next_run": "2026-12-10T20:00:00+00:00",
+      "next_run": "2026-12-11T08:00:00+00:00",
       "schedule_phase_seconds": 28800
     },
     {
@@ -913,14 +923,14 @@
     {
       "feed_id": "f3aeed2b77be805012e0b45a2b4c",
       "cycle": 41595,
-      "failures": 1,
-      "not_before": "2026-12-10T20:04:35.916175+00:00",
+      "failures": 2,
+      "not_before": "2026-12-10T21:02:25.308770+00:00",
       "expires_at": "2026-12-11T07:47:22+00:00"
     }
   ],
   "cooldowns": [],
-  "elapsed_seconds": 241.147,
+  "elapsed_seconds": 302.061,
   "input_db_unchanged": true,
-  "input_sha256": "8dc058e111bac6ac5e751f0d6758efd479bfbd7b382b91d95058f59cc3971264",
-  "shadow_sha256": "65c2382195bd26dccd9d1d6760e8cc30d56b9c451430e8d0ae35f63976f120ba"
+  "input_sha256": "4d20c3467eed02f7f8905dea9d21d72a9407d3c1a5e1daf4a0bc9fec376b2ea3",
+  "shadow_sha256": "fc2cefcd88e71558735ef599f4a824589e41f0d72cb4af493cd8f85208a2924e"
 }
