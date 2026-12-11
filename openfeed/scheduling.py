@@ -35,10 +35,13 @@ def next_phase(phase,interval_minutes,now=None):
     stamp=now.timestamp();slot=(int((stamp-phase)//period)+1)*period+phase
     return datetime.fromtimestamp(slot,timezone.utc)
 
-def publication_slot(now=None):
+def publication_slot(now=None, *, cloud=False):
     now=(now or datetime.now(timezone.utc)).astimezone(BEIJING)
-    # 08:00 through the 22:00 tick, including wake-up catch-up before 22:00.
-    if 8<=now.hour<22 or (now.hour==22 and now.minute==0):return now.strftime('%Y-%m-%dT%H')
+    # Actions runs on a 20-minute relay and may also queue or spend time
+    # crawling before publishing. Give the last cloud slot a bounded grace
+    # period while keeping its original once-per-hour reservation key.
+    last_slot_minutes = 30 if cloud else 1
+    if 8<=now.hour<22 or (now.hour==22 and now.minute<last_slot_minutes):return now.strftime('%Y-%m-%dT%H')
     return None
 
 def claim_publication_slot(path,now=None):

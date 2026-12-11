@@ -37,6 +37,6 @@ def test_retry_frozen_snapshot_never_adds_second_rss_commit(tmp_path,monkeypatch
 
 def test_pending_retries_next_allowed_hour_and_rejects_tampered_candidate(tmp_path):
  s,feed=state(tmp_path);first=p.freeze_publication(s,p.publication_intent(s,NOW));later=datetime(2026,11,6,1,5,tzinfo=timezone.utc);retry=p.publication_intent(s,later);assert retry['reuse_candidate'] and retry['slot']!=first['slot']
- assert p.publication_intent(s,datetime(2026,11,6,14,1,tzinfo=timezone.utc)) is None
+ assert p.publication_intent(s,datetime(2026,11,6,14,30,tzinfo=timezone.utc)) is None
  (s/'publication-candidate.sqlite3').write_bytes(b'changed')
  with pytest.raises(ValueError,match='missing or changed'):p.freeze_publication(s,retry)

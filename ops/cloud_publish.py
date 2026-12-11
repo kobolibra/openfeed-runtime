@@ -17,7 +17,7 @@ def publication_intent(state,now=None):
     if control.get('mode')!='production' or control.get('publish_enabled') is not True:return None
     if control.get('mac_writer_stopped') is not True or not control.get('final_mac_snapshot_sha256'):
         raise ValueError('Production publication requires final snapshot and stopped Mac writer')
-    slot=publication_slot(now)
+    slot=publication_slot(now, cloud=True)
     if slot is None:return None
     previous_path=state/'publication-state.json'
     previous=json.loads(previous_path.read_text()) if previous_path.exists() else {}

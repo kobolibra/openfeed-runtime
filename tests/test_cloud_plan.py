@@ -30,7 +30,8 @@ def test_browser_due_and_native_feed_do_not_mix_modes(state):
 def test_publication_only_and_pending_retry_respect_window(state):
  p,a,b=state;(p/'publication-state.json').unlink();r=plan(p,NOW);assert r['publication_due'] and r['reason']=='publication_only' and not r['browser_needed']
  (p/'publication-state.json').write_text(json.dumps({'slot':'2026-11-06T17','result':'attempt_reserved'}));assert plan(p,NOW)['publication_due']
- assert not plan(p,datetime(2026,11,6,14,1,tzinfo=timezone.utc))['publication_due']
+ assert plan(p,datetime(2026,11,6,14,5,tzinfo=timezone.utc))['publication_due']
+ assert not plan(p,datetime(2026,11,6,14,30,tzinfo=timezone.utc))['publication_due']
 def test_persisted_recovery_is_not_missed(state):
  p,a,b=state;update(p,'insert into recoveries values (?,?,?,?,?)',(a,1,1,(NOW-timedelta(minutes=1)).isoformat(),(NOW+timedelta(minutes=5)).isoformat()));assert plan(p,NOW)['due_count']==1
  update(p,'update recoveries set expires_at=?',((NOW-timedelta(seconds=1)).isoformat(),));assert plan(p,NOW)['due_count']==0
