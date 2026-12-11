@@ -2,6 +2,8 @@
 import hashlib
 import json
 
+from openfeed.world_bank import WDI_URL
+
 
 CAPITAL_FIELDS = {
     "title": "h3",
@@ -58,6 +60,15 @@ REPAIRS = {
 # Each repair is pinned to the previous source URL and recipe. Link moves were
 # matched against the publisher listing and preserve the original item GUID.
 PUBLISHER_REPAIRS = {
+    "8ec4c9da20a6ac465cf510ca03ee": (
+        "1b06de260ffd302d5cc85beabe9faba9ab39ea131b428136d2ec012be80cb2ee",
+        None,
+        {
+            "fetch_url": WDI_URL,
+            "world_bank_china_api": True,
+        },
+        (),
+    ),
     "3a5915df96d8f9e31c307348f558": (
         "2c392eb2d2122306e1ccf36a3bfc4287760fedf3c3ca417c736f16cfce456f4c",
         'https://www.bny.com/corporate/global/en/insights.html',
