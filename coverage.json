@@ -25,8 +25,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "0191d431ee1ec76ccc886ed516a5": {
-      "checked_at": "2026-12-10T12:28:23.854290+00:00",
-      "run_id": "48544895494",
+      "checked_at": "2026-12-11T00:38:10.613309+00:00",
+      "run_id": "48681346423",
       "result": {
         "status": "success",
         "found": 45,
@@ -925,8 +925,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "61e4a7eb46c8b76893cd81a18093": {
-      "checked_at": "2026-12-10T12:28:23.854290+00:00",
-      "run_id": "48544895494",
+      "checked_at": "2026-12-11T00:38:10.613309+00:00",
+      "run_id": "48681346423",
       "result": {
         "status": "success",
         "found": 20,
@@ -985,8 +985,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "c556cd117ca5011e45b89fdf179e": {
-      "checked_at": "2026-12-10T12:48:36.856131+00:00",
-      "run_id": "48548436481",
+      "checked_at": "2026-12-11T00:38:10.613309+00:00",
+      "run_id": "48681346423",
       "result": {
         "status": "success",
         "found": 9,
@@ -1537,12 +1537,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "ee2655e0114c7edee2f5c3537da0": {
-      "checked_at": "2026-12-10T12:48:36.856131+00:00",
-      "run_id": "48548436481",
+      "checked_at": "2026-12-11T00:38:10.613309+00:00",
+      "run_id": "48681346423",
       "result": {
         "status": "success",
         "found": 8,
-        "inserted": 0,
+        "inserted": 3,
         "message": "1 page(s), 8 unique item(s); unknown_dates=8"
       },
       "identity_preserved": true,
@@ -1801,8 +1801,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "263e0efaca3a799363c747ea1e13": {
-      "checked_at": "2026-12-10T12:48:36.856131+00:00",
-      "run_id": "48548436481",
+      "checked_at": "2026-12-11T00:38:10.613309+00:00",
+      "run_id": "48681346423",
       "result": {
         "status": "success",
         "found": 30,
