@@ -64,6 +64,9 @@ async def collect_pages(
     Each callback returns (effective_url, raw_html, encoding). Callbacks must
     implement public-IP address validation including every redirect.
     """
+    if recipe.get('world_bank_china_api') is True:
+        from .world_bank import collect_china_dashboard
+        return await collect_china_dashboard(source_url, fetch_http)
     if recipe.get('json_offset_field'):
         return await collect_json_offset_pages(source_url,recipe,fetch_http,pause=pause)
     pages = max(1, min(MAX_PAGES, int(recipe.get('max_pages', 1))))

@@ -70,6 +70,7 @@ class Recipe(BaseModel):
     direct_link_base: str=Field(default='',max_length=2048)
     response_html_path: str=Field(default='',max_length=300)
     allow_empty_native: bool=False
+    world_bank_china_api: bool=False
     required_selectors: list[str]=Field(default_factory=list,max_length=10)
     empty_selector: str=Field(default='',max_length=500)
     empty_text: str=Field(default='',max_length=300)
