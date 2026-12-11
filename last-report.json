@@ -3,45 +3,70 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "3e5d5d28ba616b756241c0a1d5c1",
-    "8389032946da1f30a08c5055d886",
-    "fc2f83c3fe8d7855ee77bc5b1aae"
+    "e9dadbc6101abc3b47a5bca9caa8",
+    "8d3f0932248a8dba20382b54a3e2",
+    "07de956e60ce611abe2801aa6819",
+    "3e0edd5750433218436481c33691",
+    "e6ded12656af1d9314e2ff76a8a1",
+    "cfc9ad34ec3112b741ae80f567a6"
   ],
   "results": [
     {
-      "id": "3e5d5d28ba616b756241c0a1d5c1",
-      "result": {
-        "status": "success",
-        "found": 22,
-        "inserted": 0,
-        "message": "1 page(s), 22 unique item(s)"
-      }
-    },
-    {
-      "id": "8389032946da1f30a08c5055d886",
-      "result": {
-        "status": "success",
-        "found": 12,
-        "inserted": 0,
-        "message": "1 page(s), 12 unique item(s); unknown_dates=12"
-      }
-    },
-    {
-      "id": "fc2f83c3fe8d7855ee77bc5b1aae",
-      "result": {
-        "status": "success",
-        "found": 36,
-        "inserted": 0,
-        "message": "1 page(s), 36 unique item(s); unknown_dates=36"
-      }
-    }
-  ],
-  "deferred": [
-    {
       "id": "e9dadbc6101abc3b47a5bca9caa8",
-      "reason": "domain_start_gap"
+      "result": {
+        "status": "success",
+        "found": 30,
+        "inserted": 0,
+        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
+      }
+    },
+    {
+      "id": "8d3f0932248a8dba20382b54a3e2",
+      "result": {
+        "status": "success",
+        "found": 10,
+        "inserted": 0,
+        "message": ""
+      }
+    },
+    {
+      "id": "07de956e60ce611abe2801aa6819",
+      "result": {
+        "status": "success",
+        "found": 6,
+        "inserted": 0,
+        "message": "3 page(s), 6 unique item(s); extraction limit reached"
+      }
+    },
+    {
+      "id": "3e0edd5750433218436481c33691",
+      "result": {
+        "status": "success",
+        "found": 25,
+        "inserted": 0,
+        "message": "1 page(s), 25 unique item(s); unknown_dates=25"
+      }
+    },
+    {
+      "id": "e6ded12656af1d9314e2ff76a8a1",
+      "result": {
+        "status": "success",
+        "found": 39,
+        "inserted": 0,
+        "message": "1 page(s), 39 unique item(s); unknown_dates=39"
+      }
+    },
+    {
+      "id": "cfc9ad34ec3112b741ae80f567a6",
+      "result": {
+        "status": "error",
+        "found": 0,
+        "inserted": 0,
+        "message": "Upstream connection failed: dns_resolution (ClientConnectorDNSError)"
+      }
     }
   ],
+  "deferred": [],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -90,7 +115,7 @@
     },
     {
       "id": "07de956e60ce611abe2801aa6819",
-      "next_run": "2026-12-11T23:38:56+00:00",
+      "next_run": "2026-12-12T11:38:56+00:00",
       "schedule_phase_seconds": 41936
     },
     {
@@ -195,7 +220,7 @@
     },
     {
       "id": "cfc9ad34ec3112b741ae80f567a6",
-      "next_run": "2026-12-11T23:51:34+00:00",
+      "next_run": "2026-12-12T11:51:34+00:00",
       "schedule_phase_seconds": 42694
     },
     {
@@ -230,7 +255,7 @@
     },
     {
       "id": "e6ded12656af1d9314e2ff76a8a1",
-      "next_run": "2026-12-11T23:47:22+00:00",
+      "next_run": "2026-12-12T11:47:22+00:00",
       "schedule_phase_seconds": 42442
     },
     {
@@ -360,7 +385,7 @@
     },
     {
       "id": "e9dadbc6101abc3b47a5bca9caa8",
-      "next_run": "2026-12-11T23:30:31+00:00",
+      "next_run": "2026-12-12T11:30:31+00:00",
       "schedule_phase_seconds": 41431
     },
     {
@@ -480,7 +505,7 @@
     },
     {
       "id": "8d3f0932248a8dba20382b54a3e2",
-      "next_run": "2026-12-11T23:34:44+00:00",
+      "next_run": "2026-12-12T11:34:44+00:00",
       "schedule_phase_seconds": 41684
     },
     {
@@ -770,7 +795,7 @@
     },
     {
       "id": "3e0edd5750433218436481c33691",
-      "next_run": "2026-12-11T23:43:09+00:00",
+      "next_run": "2026-12-12T11:43:09+00:00",
       "schedule_phase_seconds": 42189
     },
     {
@@ -894,10 +919,18 @@
       "schedule_phase_seconds": 17684
     }
   ],
-  "recoveries": [],
+  "recoveries": [
+    {
+      "feed_id": "cfc9ad34ec3112b741ae80f567a6",
+      "cycle": 41597,
+      "failures": 1,
+      "not_before": "2026-12-12T00:10:38.479603+00:00",
+      "expires_at": "2026-12-12T11:51:34+00:00"
+    }
+  ],
   "cooldowns": [],
-  "elapsed_seconds": 120.742,
+  "elapsed_seconds": 302.985,
   "input_db_unchanged": true,
-  "input_sha256": "2e62f96108ebc254ce4d9fd9a5f2f821b64969585bc2807d2960f9cf23ee50c4",
-  "shadow_sha256": "ad2d4cacbfc0ed2e7917ef43169b1a511da7a1652557386afad10d267545bf6d"
+  "input_sha256": "ad2d4cacbfc0ed2e7917ef43169b1a511da7a1652557386afad10d267545bf6d",
+  "shadow_sha256": "c2ea19c50058892a95c591c2807f72f4efe10cdddf2feb032fec3c8d401979f0"
 }
