@@ -421,8 +421,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "416de8491686141bd23c3bd9cba8": {
-      "checked_at": "2026-12-11T06:24:08.013688+00:00",
-      "run_id": "48727253725",
+      "checked_at": "2026-12-11T18:32:55.596045+00:00",
+      "run_id": "48847773465",
       "result": {
         "status": "success",
         "found": 3,
@@ -805,13 +805,13 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "c6d6e9d90e5212f64b9cd81785c8": {
-      "checked_at": "2026-12-11T06:44:22.468847+00:00",
-      "run_id": "48729908267",
+      "checked_at": "2026-12-11T18:32:55.596045+00:00",
+      "run_id": "48847773465",
       "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "Upstream HTTP 404"
+        "status": "success",
+        "found": 14,
+        "inserted": 5,
+        "message": "1 page(s), 14 unique item(s); unknown_dates=8"
       },
       "identity_preserved": true,
       "scope": "single cloud observation, not long-term acceptance"
@@ -1165,8 +1165,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "30647058c00cec39334b2abd6de2": {
-      "checked_at": "2026-12-11T06:24:08.013688+00:00",
-      "run_id": "48727253725",
+      "checked_at": "2026-12-11T18:32:55.596045+00:00",
+      "run_id": "48847773465",
       "result": {
         "status": "success",
         "found": 31,
@@ -2005,8 +2005,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "04c2f975d0d8a7a8cacd1110cedf": {
-      "checked_at": "2026-12-11T06:24:08.013688+00:00",
-      "run_id": "48727253725",
+      "checked_at": "2026-12-11T18:32:55.596045+00:00",
+      "run_id": "48847773465",
       "result": {
         "status": "success",
         "found": 4,
