@@ -3,55 +3,60 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "ecbecdfc89c70e22710fef16c8f2",
-    "3a5915df96d8f9e31c307348f558",
-    "f1d1dcc47c44790edd8d92ce14c5",
-    "d1beae3498463bcfe85cc730c54e"
+    "db5c13189d63d70687632e3589ae",
+    "4401a5b18d5dd07acc8ee80b9a65",
+    "d16e70f789387258e7baf6d59226",
+    "44ce86be10e4f2dafe8b6ee1e56f",
+    "5d0fcb5517e78d2e0d9d3da9ac8b"
   ],
   "results": [
     {
-      "id": "ecbecdfc89c70e22710fef16c8f2",
-      "result": {
-        "status": "success",
-        "found": 10,
-        "inserted": 0,
-        "message": "1 page(s), 10 unique item(s); unknown_dates=10"
-      }
-    },
-    {
-      "id": "3a5915df96d8f9e31c307348f558",
-      "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "Upstream HTTP 403"
-      }
-    },
-    {
-      "id": "f1d1dcc47c44790edd8d92ce14c5",
-      "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "Upstream HTTP 403"
-      }
-    },
-    {
-      "id": "d1beae3498463bcfe85cc730c54e",
-      "result": {
-        "status": "success",
-        "found": 0,
-        "inserted": 0,
-        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
-      }
-    }
-  ],
-  "deferred": [
-    {
       "id": "db5c13189d63d70687632e3589ae",
-      "reason": "domain_start_gap"
+      "result": {
+        "status": "success",
+        "found": 16,
+        "inserted": 0,
+        "message": "1 page(s), 16 unique item(s); unknown_dates=16"
+      }
+    },
+    {
+      "id": "4401a5b18d5dd07acc8ee80b9a65",
+      "result": {
+        "status": "success",
+        "found": 72,
+        "inserted": 0,
+        "message": "1 page(s), 72 unique item(s)"
+      }
+    },
+    {
+      "id": "d16e70f789387258e7baf6d59226",
+      "result": {
+        "status": "success",
+        "found": 19,
+        "inserted": 0,
+        "message": "1 page(s), 19 unique item(s)"
+      }
+    },
+    {
+      "id": "44ce86be10e4f2dafe8b6ee1e56f",
+      "result": {
+        "status": "success",
+        "found": 9,
+        "inserted": 0,
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
+      }
+    },
+    {
+      "id": "5d0fcb5517e78d2e0d9d3da9ac8b",
+      "result": {
+        "status": "success",
+        "found": 8,
+        "inserted": 0,
+        "message": "1 page(s), 8 unique item(s); unknown_dates=8"
+      }
     }
   ],
+  "deferred": [],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -190,7 +195,7 @@
     },
     {
       "id": "44ce86be10e4f2dafe8b6ee1e56f",
-      "next_run": "2026-12-11T05:49:28+00:00",
+      "next_run": "2026-12-11T17:49:28+00:00",
       "schedule_phase_seconds": 20968
     },
     {
@@ -540,7 +545,7 @@
     },
     {
       "id": "d16e70f789387258e7baf6d59226",
-      "next_run": "2026-12-11T05:45:15+00:00",
+      "next_run": "2026-12-11T17:45:15+00:00",
       "schedule_phase_seconds": 20715
     },
     {
@@ -555,7 +560,7 @@
     },
     {
       "id": "4401a5b18d5dd07acc8ee80b9a65",
-      "next_run": "2026-12-11T05:41:03+00:00",
+      "next_run": "2026-12-11T17:41:03+00:00",
       "schedule_phase_seconds": 20463
     },
     {
@@ -625,7 +630,7 @@
     },
     {
       "id": "db5c13189d63d70687632e3589ae",
-      "next_run": "2026-12-11T05:36:50+00:00",
+      "next_run": "2026-12-11T17:36:50+00:00",
       "schedule_phase_seconds": 20210
     },
     {
@@ -645,7 +650,7 @@
     },
     {
       "id": "5d0fcb5517e78d2e0d9d3da9ac8b",
-      "next_run": "2026-12-11T05:53:41+00:00",
+      "next_run": "2026-12-11T17:53:41+00:00",
       "schedule_phase_seconds": 21221
     },
     {
@@ -906,8 +911,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.005,
+  "elapsed_seconds": 301.425,
   "input_db_unchanged": true,
-  "input_sha256": "da9d4c9b2f1b2c8a43d2abb0ff2f982e2c6e85965919a45266cea1c01cf3e647",
-  "shadow_sha256": "47c1ffde9fe3d326615a69fc622bdc58540f8ebb286f3454f3bfec1244037e8e"
+  "input_sha256": "e4c2ffa756ee4f939f33e00114c839b6f9be585dbd8c0dd1416ec3f223839319",
+  "shadow_sha256": "10d52f3fc36d40b6c2df0ae8fa14374185ffef89977c7267eb2b1e0ce44deed9"
 }
