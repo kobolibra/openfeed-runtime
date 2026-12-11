@@ -22,7 +22,7 @@ def plan(state,now=None,targets=(),browser_horizon_seconds=900):
     if not production and control.get('shadow_until') and now>=stamp(control['shadow_until']):
         return {'work_needed':False,'due_count':0,'browser_needed':False,'publication_due':False,'reason':'validation_deadline_reached'}
     publication=False
-    slot=publication_slot(now)
+    slot=publication_slot(now, cloud=True)
     if production and control.get('publish_enabled') is True and slot:
         path=state/'publication-state.json';previous=json.loads(path.read_text()) if path.exists() else {}
         publication=previous.get('result')=='attempt_reserved' or previous.get('slot')!=slot

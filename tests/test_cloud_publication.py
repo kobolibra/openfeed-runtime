@@ -16,5 +16,11 @@ def test_publication_reserves_hour_and_respects_beijing_boundary(tmp_path):
  now=datetime(2026,11,5,0,5,tzinfo=timezone.utc);intent=publication_intent(tmp_path,now);assert intent['slot']=='2026-11-05T08'
  (tmp_path/'publication-state.json').write_text(json.dumps({**intent,'result':'complete'}));assert publication_intent(tmp_path,now) is None
  assert publication_intent(tmp_path,datetime(2026,11,5,14,0,tzinfo=timezone.utc)) is not None
- assert publication_intent(tmp_path,datetime(2026,11,5,14,1,tzinfo=timezone.utc)) is None
+ late=datetime(2026,11,5,14,5,tzinfo=timezone.utc)
+ intent=publication_intent(tmp_path,late)
+ assert intent['slot']=='2026-11-05T22'
+ assert publication_intent(tmp_path,datetime(2026,11,5,14,29,59,tzinfo=timezone.utc))['slot']==intent['slot']
+ assert publication_intent(tmp_path,datetime(2026,11,5,14,30,tzinfo=timezone.utc)) is None
+ (tmp_path/'publication-state.json').write_text(json.dumps({**intent,'result':'complete'}))
+ assert publication_intent(tmp_path,late) is None
  assert publication_intent(tmp_path,datetime(2026,11,5,23,0,tzinfo=timezone.utc)) is None
