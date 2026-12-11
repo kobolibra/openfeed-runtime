@@ -1,8 +1,8 @@
 {
   "sources": {
     "e367743c892e462a0843d6125e91": {
-      "checked_at": "2026-12-11T07:45:12.705698+00:00",
-      "run_id": "48738128135",
+      "checked_at": "2026-12-11T19:36:16.770096+00:00",
+      "run_id": "48858854916",
       "result": {
         "status": "success",
         "found": 10,
@@ -61,12 +61,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a7627d5c8cc7e356db3cf8d3d11f": {
-      "checked_at": "2026-12-11T07:45:12.705698+00:00",
-      "run_id": "48738128135",
+      "checked_at": "2026-12-11T19:36:16.770096+00:00",
+      "run_id": "48858854916",
       "result": {
         "status": "success",
         "found": 100,
-        "inserted": 0,
+        "inserted": 1,
         "message": ""
       },
       "identity_preserved": true,
@@ -1045,8 +1045,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "082596eb0f11e08cd01ec0f6664c": {
-      "checked_at": "2026-12-11T07:26:19.448639+00:00",
-      "run_id": "48735339455",
+      "checked_at": "2026-12-11T19:36:16.770096+00:00",
+      "run_id": "48858854916",
       "result": {
         "status": "success",
         "found": 5,
@@ -1117,8 +1117,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "5da3521a22a8894df72b67f330c4": {
-      "checked_at": "2026-12-11T07:45:12.705698+00:00",
-      "run_id": "48738128135",
+      "checked_at": "2026-12-11T19:36:16.770096+00:00",
+      "run_id": "48858854916",
       "result": {
         "status": "success",
         "found": 6,
@@ -1873,8 +1873,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "5667928b6c41735f365c5d6d946b": {
-      "checked_at": "2026-12-11T07:26:19.448639+00:00",
-      "run_id": "48735339455",
+      "checked_at": "2026-12-11T19:36:16.770096+00:00",
+      "run_id": "48858854916",
       "result": {
         "status": "success",
         "found": 9,
