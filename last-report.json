@@ -3,56 +3,56 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "a25bcacb9970573fe3b6e1f4a17f",
-    "76cef2b248308d8c8948ac4dce42",
-    "04c2f975d0d8a7a8cacd1110cedf",
-    "30647058c00cec39334b2abd6de2",
-    "416de8491686141bd23c3bd9cba8"
+    "c6d6e9d90e5212f64b9cd81785c8",
+    "a0bd76a4450ea8c9a93141ca0a56",
+    "4f7af7fcd8ab3e0cfcb2922580f0",
+    "e5609c170149df3d5d17a41655cd",
+    "c32e683ece138c00a16b94e0ad54"
   ],
   "results": [
     {
-      "id": "a25bcacb9970573fe3b6e1f4a17f",
+      "id": "c6d6e9d90e5212f64b9cd81785c8",
       "result": {
-        "status": "success",
-        "found": 6,
-        "inserted": 1,
-        "message": "1 page(s), 6 unique item(s); unknown_dates=6"
-      }
-    },
-    {
-      "id": "76cef2b248308d8c8948ac4dce42",
-      "result": {
-        "status": "success",
-        "found": 13,
+        "status": "error",
+        "found": 0,
         "inserted": 0,
-        "message": "1 page(s), 13 unique item(s); unknown_dates=10"
+        "message": "Upstream HTTP 404"
       }
     },
     {
-      "id": "04c2f975d0d8a7a8cacd1110cedf",
+      "id": "a0bd76a4450ea8c9a93141ca0a56",
       "result": {
         "status": "success",
-        "found": 4,
+        "found": 1,
         "inserted": 0,
-        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
+        "message": "1 page(s), 1 unique item(s); unknown_dates=1"
       }
     },
     {
-      "id": "30647058c00cec39334b2abd6de2",
-      "result": {
-        "status": "success",
-        "found": 31,
-        "inserted": 0,
-        "message": "1 page(s), 31 unique item(s); unknown_dates=1"
-      }
-    },
-    {
-      "id": "416de8491686141bd23c3bd9cba8",
+      "id": "4f7af7fcd8ab3e0cfcb2922580f0",
       "result": {
         "status": "success",
         "found": 3,
         "inserted": 0,
-        "message": "1 page(s), 3 unique item(s); unknown_dates=3"
+        "message": "1 page(s), 3 unique item(s)"
+      }
+    },
+    {
+      "id": "e5609c170149df3d5d17a41655cd",
+      "result": {
+        "status": "success",
+        "found": 100,
+        "inserted": 0,
+        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+      }
+    },
+    {
+      "id": "c32e683ece138c00a16b94e0ad54",
+      "result": {
+        "status": "success",
+        "found": 11,
+        "inserted": 0,
+        "message": "1 page(s), 11 unique item(s); unknown_dates=11"
       }
     }
   ],
@@ -335,7 +335,7 @@
     },
     {
       "id": "e5609c170149df3d5d17a41655cd",
-      "next_run": "2026-12-11T06:35:47+00:00",
+      "next_run": "2026-12-11T18:35:47+00:00",
       "schedule_phase_seconds": 23747
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "id": "c32e683ece138c00a16b94e0ad54",
-      "next_run": "2026-12-11T06:40:00+00:00",
+      "next_run": "2026-12-11T18:40:00+00:00",
       "schedule_phase_seconds": 24000
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "id": "a0bd76a4450ea8c9a93141ca0a56",
-      "next_run": "2026-12-11T06:27:22+00:00",
+      "next_run": "2026-12-11T18:27:22+00:00",
       "schedule_phase_seconds": 23242
     },
     {
@@ -735,7 +735,7 @@
     },
     {
       "id": "c6d6e9d90e5212f64b9cd81785c8",
-      "next_run": "2026-12-11T06:23:09+00:00",
+      "next_run": "2026-12-11T18:23:09+00:00",
       "schedule_phase_seconds": 22989
     },
     {
@@ -825,7 +825,7 @@
     },
     {
       "id": "4f7af7fcd8ab3e0cfcb2922580f0",
-      "next_run": "2026-12-11T06:31:34+00:00",
+      "next_run": "2026-12-11T18:31:34+00:00",
       "schedule_phase_seconds": 23494
     },
     {
@@ -911,8 +911,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 301.715,
+  "elapsed_seconds": 240.645,
   "input_db_unchanged": true,
-  "input_sha256": "10d52f3fc36d40b6c2df0ae8fa14374185ffef89977c7267eb2b1e0ce44deed9",
-  "shadow_sha256": "a41e2b8acc2f8c46a5847213625d111413c0039c9a3811f3ca650af08fb5ef63"
+  "input_sha256": "a41e2b8acc2f8c46a5847213625d111413c0039c9a3811f3ca650af08fb5ef63",
+  "shadow_sha256": "a02c10911220b2d8f6ea04bca9491240bbb17bdfc92a0140437ae230d53fcfb1"
 }
