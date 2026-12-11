@@ -3,53 +3,63 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "2eb8b49b0b9c5e0169935df73497",
-    "1535321512999d4aafe5eaaadf4c",
-    "db44423d9c9c11a529bf77cca6fb",
-    "b38bc1a473f6f10e07bb88a7def2"
+    "1192bfe3fc600887efa0ba6e8f10",
+    "00c8b28e8d6c8e70207d6c928f57",
+    "3e6e71ced7e2d7b4adc6e87d068c",
+    "f451dd0c3d136d6d947486868007",
+    "0f26170745cc27fae679d587b933"
   ],
   "results": [
     {
-      "id": "2eb8b49b0b9c5e0169935df73497",
+      "id": "1192bfe3fc600887efa0ba6e8f10",
       "result": {
         "status": "success",
-        "found": 1,
+        "found": 3,
         "inserted": 0,
-        "message": "1 page(s), 1 unique item(s); unknown_dates=1"
+        "message": "1 page(s), 3 unique item(s); unknown_dates=3"
       }
     },
     {
-      "id": "1535321512999d4aafe5eaaadf4c",
+      "id": "00c8b28e8d6c8e70207d6c928f57",
       "result": {
         "status": "success",
-        "found": 100,
+        "found": 30,
         "inserted": 0,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+        "message": "1 page(s), 30 unique item(s); unknown_dates=30"
       }
     },
     {
-      "id": "db44423d9c9c11a529bf77cca6fb",
-      "result": {
-        "status": "success",
-        "found": 10,
-        "inserted": 0,
-        "message": ""
-      }
-    },
-    {
-      "id": "b38bc1a473f6f10e07bb88a7def2",
+      "id": "3e6e71ced7e2d7b4adc6e87d068c",
       "result": {
         "status": "success",
         "found": 0,
         "inserted": 0,
         "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
+    },
+    {
+      "id": "f451dd0c3d136d6d947486868007",
+      "result": {
+        "status": "error",
+        "found": 0,
+        "inserted": 0,
+        "message": "No valid items extracted; existing RSS was preserved"
+      }
+    },
+    {
+      "id": "0f26170745cc27fae679d587b933",
+      "result": {
+        "status": "success",
+        "found": 2,
+        "inserted": 0,
+        "message": "1 page(s), 2 unique item(s); unknown_dates=2"
+      }
     }
   ],
   "deferred": [
     {
-      "id": "1192bfe3fc600887efa0ba6e8f10",
-      "reason": "global_start_gap"
+      "id": "c47ebed13a44559fc68b780e1bd4",
+      "reason": "domain_start_gap"
     }
   ],
   "next_schedule": [
@@ -210,7 +220,7 @@
     },
     {
       "id": "3e6e71ced7e2d7b4adc6e87d068c",
-      "next_run": "2026-12-11T01:41:03+00:00",
+      "next_run": "2026-12-11T13:41:03+00:00",
       "schedule_phase_seconds": 6063
     },
     {
@@ -560,7 +570,7 @@
     },
     {
       "id": "1192bfe3fc600887efa0ba6e8f10",
-      "next_run": "2026-12-11T01:32:37+00:00",
+      "next_run": "2026-12-11T13:32:37+00:00",
       "schedule_phase_seconds": 5557
     },
     {
@@ -720,7 +730,7 @@
     },
     {
       "id": "00c8b28e8d6c8e70207d6c928f57",
-      "next_run": "2026-12-11T01:36:50+00:00",
+      "next_run": "2026-12-11T13:36:50+00:00",
       "schedule_phase_seconds": 5810
     },
     {
@@ -815,7 +825,7 @@
     },
     {
       "id": "f451dd0c3d136d6d947486868007",
-      "next_run": "2026-12-11T01:45:15+00:00",
+      "next_run": "2026-12-11T13:45:15+00:00",
       "schedule_phase_seconds": 6315
     },
     {
@@ -880,7 +890,7 @@
     },
     {
       "id": "0f26170745cc27fae679d587b933",
-      "next_run": "2026-12-11T01:53:41+00:00",
+      "next_run": "2026-12-11T13:53:41+00:00",
       "schedule_phase_seconds": 6821
     },
     {
@@ -906,8 +916,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 302.011,
+  "elapsed_seconds": 240.786,
   "input_db_unchanged": true,
-  "input_sha256": "30fa03c2b18f6bbc486f1afc67aad42a6a63d7b3a45e045de7a13ad24c542608",
-  "shadow_sha256": "e11a46a699dccd576cb4483d8843755ec83cee14e2e142dc9660838d5dce8da5"
+  "input_sha256": "e11a46a699dccd576cb4483d8843755ec83cee14e2e142dc9660838d5dce8da5",
+  "shadow_sha256": "24349ba86d22efd9ae5d30b4f00307c53251a73fb4b6f52afa3eecbae3c4c45f"
 }
