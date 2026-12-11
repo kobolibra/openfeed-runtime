@@ -25,12 +25,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "0191d431ee1ec76ccc886ed516a5": {
-      "checked_at": "2026-12-11T00:38:10.613309+00:00",
-      "run_id": "48681346423",
+      "checked_at": "2026-12-11T12:28:34.348122+00:00",
+      "run_id": "48781938800",
       "result": {
         "status": "success",
         "found": 45,
-        "inserted": 0,
+        "inserted": 1,
         "message": "3 page(s), 45 unique item(s); extraction limit reached; unknown_dates=45"
       },
       "identity_preserved": true,
@@ -85,8 +85,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "96908363d036fb892f9d26df303e": {
-      "checked_at": "2026-12-11T00:18:55.466979+00:00",
-      "run_id": "48679577042",
+      "checked_at": "2026-12-11T12:28:34.348122+00:00",
+      "run_id": "48781938800",
       "result": {
         "status": "success",
         "found": 6,
@@ -349,8 +349,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "1c38037ce85170da822671f398b8": {
-      "checked_at": "2026-12-11T00:18:55.466979+00:00",
-      "run_id": "48679577042",
+      "checked_at": "2026-12-11T12:28:34.348122+00:00",
+      "run_id": "48781938800",
       "result": {
         "status": "success",
         "found": 10,
@@ -925,8 +925,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "61e4a7eb46c8b76893cd81a18093": {
-      "checked_at": "2026-12-11T00:38:10.613309+00:00",
-      "run_id": "48681346423",
+      "checked_at": "2026-12-11T12:28:34.348122+00:00",
+      "run_id": "48781938800",
       "result": {
         "status": "success",
         "found": 20,
@@ -1177,8 +1177,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cfc9ad34ec3112b741ae80f567a6": {
-      "checked_at": "2026-12-11T12:08:19.536259+00:00",
-      "run_id": "48778775079",
+      "checked_at": "2026-12-11T12:28:34.348122+00:00",
+      "run_id": "48781938800",
       "result": {
         "status": "error",
         "found": 0,
