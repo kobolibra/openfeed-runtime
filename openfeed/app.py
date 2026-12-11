@@ -62,7 +62,7 @@ class Recipe(BaseModel):
     json_page_step: int=Field(default=6,ge=1,le=100)
     empty_json_path: str=Field(default='',max_length=300)
     public_api_key: str=Field(default='',max_length=500,pattern=r'^[!-~]*$')
-    date_format: Literal['auto','unix_seconds','unix_milliseconds','embedded_calendar']='auto'
+    date_format: Literal['auto','unix_seconds','unix_milliseconds','embedded_calendar','day_month_year_dots']='auto'
     keep_fragments: bool=False
     sort_newest: bool=False
     link_template: str=Field(default='',max_length=2048)
