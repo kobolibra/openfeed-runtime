@@ -69,6 +69,7 @@ class Store:
           CREATE INDEX IF NOT EXISTS idx_revisions ON feed_revisions(feed_id, revision DESC);
           CREATE INDEX IF NOT EXISTS idx_due ON feeds(enabled,next_run);
           CREATE INDEX IF NOT EXISTS idx_items_feed ON items(feed_id, first_seen_at DESC);
+          CREATE INDEX IF NOT EXISTS idx_items_url ON items(feed_id, url);
         ''')
         # Item lifecycle is observational. Missing jobs are not removed or
         # declared closed until two COMPLETE, successful inventory scans.
@@ -152,7 +153,7 @@ class Store:
             (SELECT MAX(revision) FROM feed_revisions WHERE feed_id=feeds.id) AS recipe_revision
             FROM feeds WHERE feeds.id=?''',(ident,)))
     def list(self): return [self.public(r) for r in self.fetchall('SELECT * FROM feeds ORDER BY created_at DESC')]
-    def update(self,ident,data,*,action='updated',preserve_schedule=False):
+    def update(self,ident,data,*,action='updated',preserve_schedule=False,item_url_updates=()):
         keys=['title','description','source_url','kind','interval_minutes','enabled','recipe']
         sets=[]; params=[]
         for k in keys:
@@ -167,6 +168,11 @@ class Store:
             self.db.execute('BEGIN IMMEDIATE')
             try:
                 self.db.execute('UPDATE feeds SET '+','.join(sets)+' WHERE id=?',params)
+                # Explicit publisher link moves keep the item GUID and first-seen date.
+                for guid, new_url in item_url_updates:
+                    self.db.execute('''UPDATE items SET url=? WHERE feed_id=? AND guid=?
+                        AND NOT EXISTS (SELECT 1 FROM items WHERE feed_id=? AND url=?)''',
+                        (new_url,ident,guid,ident,new_url))
                 if not preserve_schedule:
                     self._ensure_phase(ident)
                     self.db.execute('DELETE FROM recoveries WHERE feed_id=?',(ident,))
@@ -355,10 +361,14 @@ class Store:
                                 'message':'Recipe changed while fetching; outdated results were discarded'}
                 added=0
                 if success:
+                    observed=[]
                     for x in entries:
                         guid=guid_for(x['url'])
                         old=self.db.execute('SELECT guid,title,summary,availability FROM items WHERE feed_id=? AND guid=?',(feed['id'],guid)).fetchone()
+                        if old is None:
+                            old=self.db.execute('SELECT guid,title,summary,availability FROM items WHERE feed_id=? AND url=?',(feed['id'],x['url'])).fetchone()
                         if old:
+                            guid=old['guid']
                             summary=x.get('summary') or ''
                             changed=(old['title']!=x['title'] or old['summary']!=summary)
                             reappeared=(old['availability']!='observed')
@@ -372,12 +382,12 @@ class Store:
                             self.db.execute('INSERT INTO item_events(feed_id,guid,at,event_type,title,detail) VALUES (?,?,?,?,?,?)',
                                 (feed['id'],guid,now,'new',x['title'],'First observed'))
                             added+=1
+                        observed.append(guid)
                     # An inventory can mark disappearing job ads only when the
                     # Recipe explicitly declares a complete snapshot. Never
                     # guess closures from ordinary paginated news lists.
                     recipe=feed.get('recipe') or {}
                     if recipe.get('content_type') == 'jobs' and recipe.get('complete_inventory') is True:
-                        observed=[guid_for(x['url']) for x in entries]
                         if observed:
                             placeholders=','.join('?' for _ in observed)
                             absent=self.db.execute(f"SELECT guid,title,missing_count FROM items WHERE feed_id=? AND guid NOT IN ({placeholders})",[feed['id'],*observed]).fetchall()

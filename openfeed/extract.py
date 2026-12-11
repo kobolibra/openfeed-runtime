@@ -26,6 +26,9 @@ def canonical_link(raw: str, base: str, *, keep_fragment: bool = False) -> str:
     p = urlsplit(candidate)
     if p.scheme not in ('http', 'https') or not p.hostname:
         return ''
+    # Merrill's Today’s Markets tiles sometimes append a literal backslash.
+    if p.hostname == 'www.ml.com' and re.fullmatch(r'/content/ml/en/articles/[^/]+\.html\\+', p.path):
+        candidate = urlunsplit(p._replace(path=p.path.rstrip('\\')))
     # Liepin embeds per-search identifiers in some public job detail links.
     # Remove only the known tracking keys on those paths, so a fresh listing
     # snapshot cannot generate a new RSS GUID for the same posting.
@@ -102,7 +105,7 @@ def _value_css(node: Tag, selector: str, attr_default: str = 'text') -> str:
         except (ValueError,TypeError,RecursionError) as exc:raise ValueError('Invalid JSON attribute') from exc
         return str(value) if isinstance(value,(str,int,float)) and not isinstance(value,bool) else ''
     base, sep, suffix = selector.rpartition('@')
-    if sep and (suffix in ('href','src','datetime','title','content','articletitle','articleteaser')):
+    if sep and (suffix in ('href','src','alt','datetime','title','content','articletitle','articleteaser')):
         selector, attr = base, suffix
     else:
         attr = attr_default
@@ -270,6 +273,11 @@ def embedded_calendar_date(value) -> str | None:
 def parse_json_date(value,recipe):
     mode=recipe.get('date_format','auto')
     if mode=='embedded_calendar':return embedded_calendar_date(value)
+    if mode=='day_month_year_dots':
+        if not isinstance(value, str) or not re.fullmatch(r'\d{1,2}\.\d{1,2}\.\d{4}', value):
+            return None
+        day, month, year = value.split('.')
+        return parse_date(f'{year}-{month.zfill(2)}-{day.zfill(2)}')
     if mode not in ('unix_seconds','unix_milliseconds'):return parse_date(str(value or ''))
     try:
         if isinstance(value,bool) or not re.fullmatch(r'[0-9]{12,14}' if mode=='unix_milliseconds' else r'[0-9]{9,11}',str(value)):return None
