@@ -3,56 +3,56 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "a25bcacb9970573fe3b6e1f4a17f",
-    "76cef2b248308d8c8948ac4dce42",
-    "04c2f975d0d8a7a8cacd1110cedf",
-    "30647058c00cec39334b2abd6de2",
-    "416de8491686141bd23c3bd9cba8"
+    "c6d6e9d90e5212f64b9cd81785c8",
+    "a0bd76a4450ea8c9a93141ca0a56",
+    "4f7af7fcd8ab3e0cfcb2922580f0",
+    "e5609c170149df3d5d17a41655cd",
+    "c32e683ece138c00a16b94e0ad54"
   ],
   "results": [
     {
-      "id": "a25bcacb9970573fe3b6e1f4a17f",
+      "id": "c6d6e9d90e5212f64b9cd81785c8",
       "result": {
         "status": "success",
-        "found": 6,
+        "found": 14,
         "inserted": 0,
-        "message": "1 page(s), 6 unique item(s); unknown_dates=6"
+        "message": "1 page(s), 14 unique item(s); unknown_dates=8"
       }
     },
     {
-      "id": "76cef2b248308d8c8948ac4dce42",
+      "id": "a0bd76a4450ea8c9a93141ca0a56",
       "result": {
         "status": "success",
-        "found": 13,
+        "found": 1,
         "inserted": 0,
-        "message": "1 page(s), 13 unique item(s); unknown_dates=10"
+        "message": "1 page(s), 1 unique item(s); unknown_dates=1"
       }
     },
     {
-      "id": "04c2f975d0d8a7a8cacd1110cedf",
-      "result": {
-        "status": "success",
-        "found": 4,
-        "inserted": 0,
-        "message": "1 page(s), 4 unique item(s); unknown_dates=4"
-      }
-    },
-    {
-      "id": "30647058c00cec39334b2abd6de2",
-      "result": {
-        "status": "success",
-        "found": 31,
-        "inserted": 0,
-        "message": "1 page(s), 31 unique item(s); unknown_dates=1"
-      }
-    },
-    {
-      "id": "416de8491686141bd23c3bd9cba8",
+      "id": "4f7af7fcd8ab3e0cfcb2922580f0",
       "result": {
         "status": "success",
         "found": 3,
         "inserted": 0,
-        "message": "1 page(s), 3 unique item(s); unknown_dates=3"
+        "message": "1 page(s), 3 unique item(s)"
+      }
+    },
+    {
+      "id": "e5609c170149df3d5d17a41655cd",
+      "result": {
+        "status": "success",
+        "found": 100,
+        "inserted": 0,
+        "message": "1 page(s), 100 unique item(s); extraction limit reached"
+      }
+    },
+    {
+      "id": "c32e683ece138c00a16b94e0ad54",
+      "result": {
+        "status": "success",
+        "found": 11,
+        "inserted": 0,
+        "message": "1 page(s), 11 unique item(s); unknown_dates=11"
       }
     }
   ],
@@ -335,7 +335,7 @@
     },
     {
       "id": "e5609c170149df3d5d17a41655cd",
-      "next_run": "2026-12-12T06:35:47+00:00",
+      "next_run": "2026-12-12T18:35:47+00:00",
       "schedule_phase_seconds": 23747
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "id": "c32e683ece138c00a16b94e0ad54",
-      "next_run": "2026-12-12T06:40:00+00:00",
+      "next_run": "2026-12-12T18:40:00+00:00",
       "schedule_phase_seconds": 24000
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "id": "a0bd76a4450ea8c9a93141ca0a56",
-      "next_run": "2026-12-12T06:27:22+00:00",
+      "next_run": "2026-12-12T18:27:22+00:00",
       "schedule_phase_seconds": 23242
     },
     {
@@ -735,7 +735,7 @@
     },
     {
       "id": "c6d6e9d90e5212f64b9cd81785c8",
-      "next_run": "2026-12-12T06:23:09+00:00",
+      "next_run": "2026-12-12T18:23:09+00:00",
       "schedule_phase_seconds": 22989
     },
     {
@@ -825,7 +825,7 @@
     },
     {
       "id": "4f7af7fcd8ab3e0cfcb2922580f0",
-      "next_run": "2026-12-12T06:31:34+00:00",
+      "next_run": "2026-12-12T18:31:34+00:00",
       "schedule_phase_seconds": 23494
     },
     {
@@ -911,8 +911,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 301.862,
+  "elapsed_seconds": 240.918,
   "input_db_unchanged": true,
-  "input_sha256": "42bfd3f43aa2979c7b800ddbb5ed64688e5eadc07179986c002980b03d848811",
-  "shadow_sha256": "50ffbecbc2d4fc3615521b5fb64ad36810165b160dc56713c03ff7b683896f50"
+  "input_sha256": "0e6a9c2b8f8557d7f528eb70eb9b2991d2ac8978b6401bde12ae8cd4ecf5cd85",
+  "shadow_sha256": "ebd5f8c0cbcad53590e49d364ddddb7aa27e3fe6bbc7e5f1c335b5df9f567e4f"
 }
