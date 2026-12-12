@@ -368,6 +368,40 @@ PUBLISHER_REPAIRS = {
     ),
 }
 
+DEC12_REPAIRS = {
+    "b107d4252ea0aa97e2da71ff1ed0": (
+        "2a628330273b1171d66e1f3ca3eb17855fe29a8bf212ee45aa3007dbbf390757",
+        {
+            "required_selectors": ['h1:-soup-contains("The Big Idea")',
+                                   'h2:-soup-contains("Previous Big Idea series")'],
+            "item_selector": (
+                'h2:has(a:is([href^="/20"],[href^="https://hbr.org/20"])), '
+                'li:has(h3 a:is([href^="/20"],[href^="https://hbr.org/20"]))'
+                ':not(:has(li)), li.tile-small:has(.series-article-title a)'
+            ),
+            "fields": {
+                "title": ".series-article-title a ?? h3 a ?? a",
+                "link": ".series-article-title a@href ?? h3 a@href ?? a@href",
+                "date": "time", "summary": ".series-summary",
+            },
+            "min_items": 30,
+        },
+    ),
+    "f451dd0c3d136d6d947486868007": (
+        "a9d9af3c0badc653c3c995f0e85081df2b4d335aa3f318cf16aa0c7544cbb1c8",
+        {
+            "mode": "json", "request_method": "POST",
+            "fetch_url": "https://privatebank.jpmorgan.com/apac/en/insights/_jcr_content.insightsSwitch.html?sort=recent",
+            "request_json": {"rows": 100, "start": 0},
+            "json_contract": {"response.start": 0, "response.numFoundExact": True},
+            "item_selector": "response.docs",
+            "fields": {"title": "title", "link": "url", "date": "publishdate", "summary": "description"},
+            "min_items": 100, "min_dated_pct": 100,
+        },
+    ),
+}
+
+
 def apply_repairs(store):
     """Apply to an isolated cycle database before selection and extraction."""
     updated = []
@@ -400,4 +434,15 @@ def apply_repairs(store):
             item_url_updates=item_url_updates,
         )
         updated.append(feed_id)
+    for feed_id, (digest, changes) in DEC12_REPAIRS.items():
+        feed = store.get(feed_id)
+        if not feed or not feed["enabled"]:
+            continue
+        original = json.dumps([feed["source_url"], feed["recipe"]], sort_keys=True)
+        if hashlib.sha256(original.encode()).hexdigest() != digest:
+            continue
+        store.update(feed_id, {"recipe": {**feed["recipe"], **changes}},
+                     action="repair_publisher_20261212", preserve_schedule=True)
+        if feed_id not in updated:
+            updated.append(feed_id)
     return updated

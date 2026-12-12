@@ -299,6 +299,15 @@ def extract_json_articles(content: str, url: str, recipe: dict) -> tuple[list[di
     records = _json_path(document, path)
     if not isinstance(records, list):
         raise ValueError('JSON item path must resolve to an array')
+    if recipe.get("fetch_url") == "https://privatebank.jpmorgan.com/apac/en/insights/_jcr_content.insightsSwitch.html?sort=recent":
+        if url != recipe["fetch_url"]:
+            raise ValueError("J.P. Morgan APAC endpoint redirected")
+        if len(records) != 100 or any(
+            not isinstance(row, dict) or not isinstance(row.get("url"), str)
+            or not row["url"].startswith("/apac/en/insights/")
+            or ".." in row["url"].split("/") for row in records
+        ):
+            raise ValueError("Unexpected J.P. Morgan APAC insights response")
     if len(records) > 500:
         raise ValueError('JSON item path contains more than 500 records')
     filters=recipe.get('json_filters') or {}
