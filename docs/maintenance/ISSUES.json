@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16T01:40:00+00:00",
+  "updated": "2026-12-12T01:47:11.928408+00:00",
   "note": "这是问题台账，不是实时错误列表；需结合最新快照。",
   "issues": [
     {
@@ -148,6 +148,13 @@
       "summary": "访问受阻页识别扩充：Cloudflare Attention Required、Akamai/CloudFront Access Denied、Vercel Security Checkpoint、Aliyun WAF、Akamai “URL rejected”",
       "evidence": "公共仓 runtime-cloud.yml:193/private-source-probe.yml:43 → 22b0142aef；push f4e97fb→ec2b4aa（2026-11-16T01:27Z），git object 层核验；私有 main=d899cf2；模板 6b3eca7c；525 tests passed",
       "next_action": "观察 12h 周期（158→healthy）；8 个 error 源：2 个已知 403（CEPR/Julius，ACCESS-001/CLOUD-002 单列）+6 个新（世界银行中国看板/Oaktree Feeder/Capital Group Institutional/Amundi Research/Invesco PDFs/ANU China Update）——未授权不动；如需侦查先只读探测再报告，签名前必须逐源授权；勿恢复已删源"
+    },
+    {
+      "id": "PUB-20261212",
+      "status": "open",
+      "summary": "12 月 12 日生产复核，基线 ba72a23，私有 shadow-state 检查点 48913798324，170 源 163 正常 7 异常。法巴 48862437243 抓 14 增 1，喜马拉雅 48847773465 抓 14 增 5，摩根大通 48795074750 抓 12 增 2。公开 9e7f5d6 全量 170 XML 与 OPML 字节一致，5094 条，三源新增 GUID 均已在对应 RSS。BNY 48836593731、CEPR 48840351515、Julius 48889976998 返回 403，Capital Group 有机构资格要求，HSBC 依约跳过。世界银行 48911523241 和 48913798324 均超时，HBR 未提取。",
+      "evidence": "生产副本使用 ops/run_cycle.py --mode fixtures --repair-legacy-recipes 逐源回放真实响应。世界银行 2 请求 24/0，摩根大通 100/2，BNY 3/1，输入哈希未变。HBR 只通过结构样例，当前直连 403。",
+      "next_action": "核查下一生产检查点的 source_sha、规则版本、分源运行和公开 XML。BNY 本地可读，生产仍拒绝，禁止将回放作线上成功。CEPR 和 Julius 保留原范围，不绕过资格或挑战页面。"
     }
   ]
 }

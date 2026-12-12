@@ -289,6 +289,12 @@ def validate_json_request(value):
     return value
 
 
+def _request_timeout(url: str) -> float:
+    from .world_bank import DEBT_PERIODS_URL, HCI_URL, WDI_URL
+    default = '30' if url in (DEBT_PERIODS_URL, HCI_URL, WDI_URL) else '15'
+    return min(60., max(3., float(os.getenv('OPENFEED_FETCH_TIMEOUT', default))))
+
+
 async def _fetch_once(url: str, *, method: str = 'GET', data: dict | None = None, json_data: dict | None = None, public_api_key: str = '') -> tuple[str, bytes, str]:
     if json_data is not None:
         validate_json_request(json_data)
@@ -301,7 +307,7 @@ async def _fetch_once(url: str, *, method: str = 'GET', data: dict | None = None
             not isinstance(data, dict) or len(data) > 20 or
             any(not isinstance(k, str) or not isinstance(v, str) or len(k) > 80 or len(v) > 500 for k, v in data.items()))):
         raise ValueError('Invalid bounded public request')
-    timeout = min(60., max(3., float(os.getenv('OPENFEED_FETCH_TIMEOUT', '15'))))
+    timeout = _request_timeout(url)
     byte_limit = min(8_000_000, max(100_000, int(os.getenv('OPENFEED_MAX_FETCH_BYTES', str(MAX_BYTES)))))
     headers = {'User-Agent': USER_AGENT,
                'Accept': 'text/html,application/rss+xml,application/atom+xml,application/xml,text/xml,application/json,application/feed+json;q=0.8,*/*;q=0.3'}
@@ -372,7 +378,7 @@ async def _fetch_with_retry(url: str, *, method: str = 'GET', data: dict | None 
 
 async def fetch(url: str, **options) -> tuple[str, bytes, str]:
     # One deadline covers redirects and the immediate retry, not each hop anew.
-    budget=min(125.,max(45.,2*float(os.getenv('OPENFEED_FETCH_TIMEOUT','15'))+5))
+    budget=min(125.,max(45.,2*_request_timeout(url)+5))
     try:
         async with asyncio.timeout(budget):
             return await _fetch_with_retry(url,**options)

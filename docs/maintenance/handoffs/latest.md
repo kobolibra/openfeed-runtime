@@ -1,17 +1,9 @@
-维护者：本会话 agent（2026-11-16T01:31:00Z，09:31 北京时间）。用户指令：github 提供 PAT、认真分析思考、直接合并、顶级交付、马上给我全都改好、随后授予 kobolibra/openfeed-feeds 写权限。
+维护者：Codex，2026-12-12T01:47:11.928408+00:00。12 月 12 日生产复核，基线 ba72a23，私有 shadow-state 检查点 48913798324，170 源 163 正常 7 异常。法巴 48862437243 抓 14 增 1，喜马拉雅 48847773465 抓 14 增 5，摩根大通 48795074750 抓 12 增 2。公开 9e7f5d6 全量 170 XML 与 OPML 字节一致，5094 条，三源新增 GUID 均已在对应 RSS。BNY 48836593731、CEPR 48840351515、Julius 48889976998 返回 403，Capital Group 有机构资格要求，HSBC 依约跳过。世界银行 48911523241 和 48913798324 均超时，HBR 未提取。
 
-部署状态：已切换（2026-11-16T01:27Z）。公共仓提交 f4e97fb→ec2b4aa（.github/workflows/runtime-cloud.yml:193 与 private-source-probe.yml:43 两处 ref 14d068b0cf3fa3239c3862bec10bd048d13664be → 22b0142aefcd278f23886774a6215e2423075494，fast-forward，零其他改动）；生效口径＝2026-11-16T01:27Z 之后创建的 run 即检出 22b0142；此前 waiting run 无需干预。私有侧 main=d899cf2（代码 22b0142 + 模板 6b3eca7c + 第10轮留档），模板 pin 与生产一致。线上抓取发布照常，健康检查观察一个 12h 周期。
+部署状态：提交时为候选，公开 runtime-cloud.yml 的 ref 和私有检查点为验收依据。新版本只调整世界银行三个固定接口默认时限至 30 秒，九期响应含债务空记录，稀疏才补查。摩根大通改同一 APAC 栏目 recent 接口，约束 100 条、路径、日期和起点。HBR 按 The Big Idea 当期及往期标题改规则，至少 30 条。保留订阅、历史和相位。
 
-验证：公共仓 ls-remote/git object 层逐行核验两处 ref=22b0142（raw.githubusercontent CDN 缓存滞后，以 API/git object 为准）；openfeed-runtime main=d899cf2；access_barriers 专项 25/25；python3 -m pytest tests/ → 525 passed，2 failed（Chromium 缺失，无关），4 skipped。未改动：workflow 逻辑/cron/EXPIRY/Secrets/数据库/shadow-state/GUID/相位/发布地址；未强推。
+验证：生产副本使用 ops/run_cycle.py --mode fixtures --repair-legacy-recipes 逐源回放真实响应。世界银行 2 请求 24/0，摩根大通 100/2，BNY 3/1，输入哈希未变。HBR 只通过结构样例，当前直连 403。 FONTCONFIG_PATH=/tmp/fonts OPENFEED_CHROMIUM_PATH=/tmp/chromium python -m pytest -q tests，544 通过，1 条依赖弃用告警。副本两次迁移验证 170 个来源相位和 5619 条 GUID/首次发现时间未改。 证据见 latest-snapshot.json 和上述 GitHub 运行。
 
-未完成：① 观察一个正常 12h 周期（healthy 数不降、CEPR/Julius 单列 403、无 access barrier 误报）——由你照常看页面/feed 即可；② latest-snapshot.json 未刷新（本 sandbox 无 127.0.0.1:8765 管理镜像与 .openfeed-local 令牌），check_handoff 仅 FAIL 快照两项，需用户本机补跑 tools/maintenance_snapshot.py && tools/check_handoff.py；③ docs/maintenance/optimization-20261106/test_environment_clock.py 前置损坏导入（production_relay_logic 不存在）未擅改，待归并处理。
+未完成：新版本生产抓取验收。核查下一生产检查点的 source_sha、规则版本、分源运行和公开 XML。BNY 本地可读，生产仍拒绝，禁止将回放作线上成功。CEPR 和 Julius 保留原范围，不绕过资格或挑战页面。
 
-下一步：用户本机服务在线时运行 cd OpenFeed项目根 && python tools/maintenance_snapshot.py && python tools/check_handoff.py 完成 REL-008 门禁；若 healthy 数无下降即验收通过；如需回滚，公共仓两行改回 14d068b / 模板改回 b9516dab（零数据迁移）。
-
-
-## 2026-11-16T01:39Z 本机交接门禁实况复核（用户机器执行）
-用户在本机执行 maintenance_snapshot.py（168/160/8/paused 0；证据 20261116T013934692522Z.json），追加观察块后 `tools/check_handoff.py` 输出 **PASS**。注意：本机 `work/local-trial/source` 不是 git 仓库，未与 GitHub 自动同步；门禁 PASS 仅证明本机记账自洽与快照新鲜，**不等于任何网站可用性**（8 个异常源仍异常）。
-异常源（用户本机列举）：CEPR·VoxEU China 查询（6 连败，已知 403）、Julius Baer·Insights（3 连败，已知 403）、世界银行·中国数据看板（1 连败，2026-11-16T01:25Z）、Oaktree·Feeder 公开更新目录（9 连败）、Capital Group·Institutional Insights（8 连败）、Amundi Research·Latest Articles（1 连败）、Invesco·Global Sovereign Study PDFs（4 连败）、ANU Press·China Update（3 连败）。
-未做：未恢复 Man/Eurasia/Cantor；未代签/绕过；未改 8 个源任何配置；Hunter 尸体不动。
-下一步：观察 12h 周期；若要逐源侦查需用户明确授权，先只读探测后逐源出报告。
-
+下一步：跟踪 PUB-20261212。如发生回退，恢复工作流原 pin ba72a23 并从 feed_revisions 定向恢复 HBR 和 JPM 上一版规则，不回滚生产数据库。

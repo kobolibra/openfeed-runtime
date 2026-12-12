@@ -62,16 +62,17 @@ async def read_observations(fetch_http, url, allowed_codes):
 async def collect_china_dashboard(source_url, fetch_http):
     if source_url != DASHBOARD:
         raise ValueError("World Bank China API is restricted to the China dashboard")
-    latest = await read_observations(fetch_http, WDI_URL, WDI_CODES)
+    # The 9-period response includes explicit nulls for debt and covers
+    # the current dashboard. Query older observations only for sparse series.
+    latest = await read_observations(fetch_http, DEBT_PERIODS_URL, WDI_CODES)
     pages = 2
     if DEBT not in latest:
-        # The most-recent-non-empty response omits indicators with no value.
-        # Require a separate official null record rather than treating an
-        # arbitrary missing indicator as a valid empty result.
-        periods = await read_observations(fetch_http, DEBT_PERIODS_URL, WDI_CODES)
-        if DEBT not in periods:
-            raise ValueError("World Bank debt availability was not confirmed")
-        latest[DEBT] = periods[DEBT]
+        raise ValueError("World Bank debt availability was not confirmed")
+    sparse = {code for code in WDI_CODES if code != DEBT
+              and (code not in latest or latest[code][2] is None)}
+    if sparse:
+        older = await read_observations(fetch_http, WDI_URL, WDI_CODES)
+        latest.update({code: older[code] for code in sparse if code in older})
         pages += 1
     latest.update(await read_observations(fetch_http, HCI_URL, (HUMAN_CAPITAL,)))
     if latest.keys() != set(WDI_CODES) | {HUMAN_CAPITAL} or any(
