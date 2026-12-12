@@ -974,12 +974,12 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a5108315a70ff1a860a0d4658bbf": {
-      "checked_at": "2026-12-12T01:00:54.323355+00:00",
-      "run_id": "48909182220",
+      "checked_at": "2026-12-12T13:09:22.269394+00:00",
+      "run_id": "48977674797",
       "result": {
         "status": "success",
         "found": 10,
-        "inserted": 0,
+        "inserted": 1,
         "message": "1 page(s), 10 unique item(s)"
       },
       "identity_preserved": true,
@@ -1194,8 +1194,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "a25735e917d28eb8a649da05c3d3": {
-      "checked_at": "2026-12-12T01:21:56.523079+00:00",
-      "run_id": "48911523241",
+      "checked_at": "2026-12-12T13:09:22.269394+00:00",
+      "run_id": "48977674797",
       "result": {
         "status": "success",
         "found": 0,
@@ -1542,8 +1542,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "cae3ecc842cffe49c3a31b612f18": {
-      "checked_at": "2026-12-12T01:00:54.323355+00:00",
-      "run_id": "48909182220",
+      "checked_at": "2026-12-12T13:09:22.269394+00:00",
+      "run_id": "48977674797",
       "result": {
         "status": "success",
         "found": 9,
