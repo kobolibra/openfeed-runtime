@@ -273,6 +273,15 @@ def embedded_calendar_date(value) -> str | None:
 def parse_json_date(value,recipe):
     mode=recipe.get('date_format','auto')
     if mode=='embedded_calendar':return embedded_calendar_date(value)
+    if mode == 'italian_month':
+        months = "gen feb mar apr mag giu lug ago set ott nov dic".split()
+        match = re.fullmatch(r"(\d{1,2}) ([a-z]{3}) (\d{4})", str(value).lower())
+        if not match or match[2] not in months:
+            return None
+        return parse_date(f"{match[3]}-{months.index(match[2])+1:02}-{match[1].zfill(2)}")
+    if mode == 'editorial_timestamp':
+        match = re.fullmatch(r"(\d{1,2} [A-Za-z]+, \d{4}) \| \d{1,2}:\d{2}[ap]m", str(value), re.I)
+        return parse_date(match[1]) if match else None
     if mode=='day_month_year_dots':
         if not isinstance(value, str) or not re.fullmatch(r'\d{1,2}\.\d{1,2}\.\d{4}', value):
             return None
@@ -484,6 +493,9 @@ def extract_articles(html: str, url: str, recipe: dict | None = None) -> tuple[l
         return extract_pdf_articles(html, url, cfg)
     from .access_barriers import reject_access_page
     reject_access_page(html)
+    if cfg.get("dbs_economics") is True:
+        from .dbs import economics
+        return economics(html, url, parse_date, clean_text)
     fields = cfg.get('fields') or {}
     if mode == 'xpath':
         root = LH.fromstring(html, base_url=url)

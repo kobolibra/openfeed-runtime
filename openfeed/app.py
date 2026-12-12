@@ -62,7 +62,7 @@ class Recipe(BaseModel):
     json_page_step: int=Field(default=6,ge=1,le=100)
     empty_json_path: str=Field(default='',max_length=300)
     public_api_key: str=Field(default='',max_length=500,pattern=r'^[!-~]*$')
-    date_format: Literal['auto','unix_seconds','unix_milliseconds','embedded_calendar','day_month_year_dots']='auto'
+    date_format: Literal['auto','unix_seconds','unix_milliseconds','embedded_calendar','day_month_year_dots','italian_month','editorial_timestamp']='auto'
     keep_fragments: bool=False
     sort_newest: bool=False
     link_template: str=Field(default='',max_length=2048)
@@ -70,6 +70,7 @@ class Recipe(BaseModel):
     direct_link_base: str=Field(default='',max_length=2048)
     response_html_path: str=Field(default='',max_length=300)
     allow_empty_native: bool=False
+    dbs_economics: bool=False
     world_bank_china_api: bool=False
     required_selectors: list[str]=Field(default_factory=list,max_length=10)
     empty_selector: str=Field(default='',max_length=500)
