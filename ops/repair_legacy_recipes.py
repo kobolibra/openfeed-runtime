@@ -369,6 +369,23 @@ PUBLISHER_REPAIRS = {
 }
 
 DEC12_REPAIRS = {
+    "694dbeab087f3ed0ca6f243a435b": (
+        "c6e3e113e02a2b518eae9882b08dbb5206bbedb86470db39e1976007b2e3e04a",
+        {"dbs_economics": True, "min_items": 8, "min_dated_pct": 100},
+    ),
+    "e421960cd65285a070c5056b6d52": (
+        "e1359e56b59e5730689a561b63cf1cbf3bd2ca23977d1cbc354aee9c923a08be",
+        {"date_format": "italian_month", "min_dated_pct": 75},
+    ),
+    "dc84124b59341b4a2ee85458bae1": (
+        "a51b7fe89a451281f3a0cee550cd8b64690d656aecee4d704000d95a375bc958",
+        {
+            "date_format": "editorial_timestamp", "min_dated_pct": 75,
+            "fields": {"title": "h2,h3", "link": "h2 a,h3 a@href",
+                       "date": '.jet-listing-dynamic-field__content:-soup-contains-own(" | ")',
+                       "summary": ".jet-listing-dynamic-field__content p"},
+        },
+    ),
     "b107d4252ea0aa97e2da71ff1ed0": (
         "2a628330273b1171d66e1f3ca3eb17855fe29a8bf212ee45aa3007dbbf390757",
         {

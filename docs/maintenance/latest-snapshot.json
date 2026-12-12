@@ -1,7 +1,7 @@
 {
   "captured_at": "2026-12-12T01:47:11.928408+00:00",
   "scope": "Read-only private production checkpoint, not a Mac API observation. source_sha256 identifies candidate, not deployed code.",
-  "source_sha256": "c29e5e84f84cf29bc0ee622107d757aca1b52e77aea7f95db3e3c15dd2dddbaa",
+  "source_sha256": "815f56fc9e7a4626da878dcb55f6f8b78c13e6cdbde5a57858e42618eec32ae8",
   "production_commit": "ba72a2311853f1b98009ffbd6e77178997cc5e6a",
   "run_id": "48913798324",
   "database_sha256": "58e09bef7068f041b0054e8f1da8f1d0dfb417f15c450d7e89c13a8f67be120b",

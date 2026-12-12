@@ -307,3 +307,7 @@
 生产副本使用 ops/run_cycle.py --mode fixtures --repair-legacy-recipes 逐源回放真实响应。世界银行 2 请求 24/0，摩根大通 100/2，BNY 3/1，输入哈希未变。HBR 只通过结构样例，当前直连 403。
 
 核查下一生产检查点的 source_sha、规则版本、分源运行和公开 XML。BNY 本地可读，生产仍拒绝，禁止将回放作线上成功。CEPR 和 Julius 保留原范围，不绕过资格或挑战页面。
+
+## 2026-12-12 列表完整性及日期
+
+第二轮复查补齐 DBS Global Economics 同页置顶和分类记录，逐项校验分类与链接。Azimut 按意大利语月份、Redwheel 按日期栏读取完整年月日。在 48913798324 的生产副本上以 ops/run_cycle.py --mode fixtures 回放，DBS 8→12，较库新增 4 条；Azimut 8/8、Redwheel 12/12 均有日期，三源无原卡片链接丢失。首次及重复迁移均保留 170 源相位和 5619 项历史身份。Chromium 140 + python -m pytest -q tests 全部 547 项通过。核验新版本分源运行及发布，保留 403 和机构限制记录。DBS 补齐的四个卡位与较库新增四条为不同统计口径。

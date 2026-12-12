@@ -155,6 +155,13 @@
       "summary": "12 月 12 日生产复核，基线 ba72a23，私有 shadow-state 检查点 48913798324，170 源 163 正常 7 异常。法巴 48862437243 抓 14 增 1，喜马拉雅 48847773465 抓 14 增 5，摩根大通 48795074750 抓 12 增 2。公开 9e7f5d6 全量 170 XML 与 OPML 字节一致，5094 条，三源新增 GUID 均已在对应 RSS。BNY 48836593731、CEPR 48840351515、Julius 48889976998 返回 403，Capital Group 有机构资格要求，HSBC 依约跳过。世界银行 48911523241 和 48913798324 均超时，HBR 未提取。",
       "evidence": "生产副本使用 ops/run_cycle.py --mode fixtures --repair-legacy-recipes 逐源回放真实响应。世界银行 2 请求 24/0，摩根大通 100/2，BNY 3/1，输入哈希未变。HBR 只通过结构样例，当前直连 403。",
       "next_action": "核查下一生产检查点的 source_sha、规则版本、分源运行和公开 XML。BNY 本地可读，生产仍拒绝，禁止将回放作线上成功。CEPR 和 Julius 保留原范围，不绕过资格或挑战页面。"
+    },
+    {
+      "id": "PUB-20261212-B",
+      "status": "pending_production",
+      "summary": "第二轮复查补齐 DBS Global Economics 同页置顶和分类记录，逐项校验分类与链接。Azimut 按意大利语月份、Redwheel 按日期栏读取完整年月日。",
+      "evidence": "在 48913798324 的生产副本上以 ops/run_cycle.py --mode fixtures 回放，DBS 8→12，较库新增 4 条；Azimut 8/8、Redwheel 12/12 均有日期，三源无原卡片链接丢失。首次及重复迁移均保留 170 源相位和 5619 项历史身份。Chromium 140 + python -m pytest -q tests 全部 547 项通过。",
+      "next_action": "核验新版本分源运行及发布，保留 403 和机构限制记录。DBS 补齐的四个卡位与较库新增四条为不同统计口径。"
     }
   ]
 }
