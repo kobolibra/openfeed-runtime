@@ -1082,16 +1082,8 @@
       "scope": "single cloud observation, not long-term acceptance"
     },
     "d4195c70b086e1a849e1266295e5": {
-      "checked_at": "2026-12-12T03:23:05.118397+00:00",
-      "run_id": "48924178848",
-      "result": {
-        "status": "error",
-        "found": 0,
-        "inserted": 0,
-        "message": "Upstream HTTP 403"
-      },
-      "identity_preserved": true,
-      "scope": "single cloud observation, not long-term acceptance"
+      "status": "not_tested",
+      "reason": "User updated source configuration from local UI"
     },
     "1ff79b2b49af40183397003d1e6a": {
       "checked_at": "2026-12-12T03:02:30.897298+00:00",

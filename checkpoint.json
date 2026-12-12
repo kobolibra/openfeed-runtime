@@ -1,10 +1,14 @@
 {
   "run_id": "48949967236",
   "previous_sha256": "de7e4ccc99aeafc99d93d08bc2d5079839111bf9c928501809bc351a5d23711a",
-  "database_sha256": "2efe64c6874759e776bf509960cd8562ad01af3e37e9433cc91ece91f9866c8c",
+  "database_sha256": "a7878c4b5bbfeaead701403c66e7430e2c8259f4f980dbe0c86ac4553ca6689c",
   "scope": "production cloud state",
   "source_sha": "72f71569e234b9af1a90f17ed5aee553da1931eb",
-  "previous_state_commit": "5a0531242ff618be21cdb51ba740d965ad09c10e",
-  "rss_manifest_sha256": "5698c36b84be3d0b48782af820cdca25626f87216efa99969380ce322e86351c",
-  "source_identity_preserved": true
+  "previous_state_commit": "98a75e2ab59fb1f3bac73eecf7a9c0e9ef444610",
+  "rss_manifest_sha256": "0728a71da8e5e5d2843a1c963d23448ed21c6ed1ff5a898abe0c3d9a94e22230",
+  "source_identity_preserved": true,
+  "management_edit_at": "2026-12-12T08:08:24.034793+00:00",
+  "management_source_ids": [
+    "d4195c70b086e1a849e1266295e5"
+  ]
 }
