@@ -3,55 +3,70 @@
   "shadow_only": true,
   "published": false,
   "selected": [
-    "eab7c97f85c7acad581b4df1a474",
-    "aa79d80f04758b239618ca451c3d",
-    "ecbecdfc89c70e22710fef16c8f2",
-    "3a5915df96d8f9e31c307348f558"
+    "d1beae3498463bcfe85cc730c54e",
+    "f1d1dcc47c44790edd8d92ce14c5",
+    "4401a5b18d5dd07acc8ee80b9a65",
+    "d16e70f789387258e7baf6d59226",
+    "44ce86be10e4f2dafe8b6ee1e56f",
+    "db5c13189d63d70687632e3589ae"
   ],
   "results": [
     {
-      "id": "eab7c97f85c7acad581b4df1a474",
+      "id": "d1beae3498463bcfe85cc730c54e",
       "result": {
         "status": "success",
-        "found": 100,
-        "inserted": 0,
-        "message": "1 page(s), 100 unique item(s); extraction limit reached"
-      }
-    },
-    {
-      "id": "aa79d80f04758b239618ca451c3d",
-      "result": {
-        "status": "error",
         "found": 0,
         "inserted": 0,
-        "message": "No valid items extracted; existing RSS was preserved"
+        "message": "1 page(s), 0 unique item(s); official empty listing confirmed; existing RSS retained"
       }
     },
     {
-      "id": "ecbecdfc89c70e22710fef16c8f2",
-      "result": {
-        "status": "success",
-        "found": 10,
-        "inserted": 0,
-        "message": "1 page(s), 10 unique item(s); unknown_dates=10"
-      }
-    },
-    {
-      "id": "3a5915df96d8f9e31c307348f558",
+      "id": "f1d1dcc47c44790edd8d92ce14c5",
       "result": {
         "status": "error",
         "found": 0,
         "inserted": 0,
         "message": "Upstream HTTP 403"
       }
-    }
-  ],
-  "deferred": [
+    },
     {
-      "id": "d1beae3498463bcfe85cc730c54e",
-      "reason": "domain_start_gap"
+      "id": "4401a5b18d5dd07acc8ee80b9a65",
+      "result": {
+        "status": "success",
+        "found": 72,
+        "inserted": 0,
+        "message": "1 page(s), 72 unique item(s)"
+      }
+    },
+    {
+      "id": "d16e70f789387258e7baf6d59226",
+      "result": {
+        "status": "success",
+        "found": 19,
+        "inserted": 0,
+        "message": "1 page(s), 19 unique item(s)"
+      }
+    },
+    {
+      "id": "44ce86be10e4f2dafe8b6ee1e56f",
+      "result": {
+        "status": "success",
+        "found": 9,
+        "inserted": 0,
+        "message": "1 page(s), 9 unique item(s); unknown_dates=9"
+      }
+    },
+    {
+      "id": "db5c13189d63d70687632e3589ae",
+      "result": {
+        "status": "success",
+        "found": 16,
+        "inserted": 0,
+        "message": "1 page(s), 16 unique item(s); unknown_dates=16"
+      }
     }
   ],
+  "deferred": [],
   "next_schedule": [
     {
       "id": "1535321512999d4aafe5eaaadf4c",
@@ -65,7 +80,7 @@
     },
     {
       "id": "f1d1dcc47c44790edd8d92ce14c5",
-      "next_run": "2026-12-12T17:32:37+00:00",
+      "next_run": "2026-12-13T05:32:37+00:00",
       "schedule_phase_seconds": 19957
     },
     {
@@ -130,7 +145,7 @@
     },
     {
       "id": "d1beae3498463bcfe85cc730c54e",
-      "next_run": "2026-12-12T17:24:12+00:00",
+      "next_run": "2026-12-13T05:24:12+00:00",
       "schedule_phase_seconds": 19452
     },
     {
@@ -190,7 +205,7 @@
     },
     {
       "id": "44ce86be10e4f2dafe8b6ee1e56f",
-      "next_run": "2026-12-12T17:49:28+00:00",
+      "next_run": "2026-12-13T05:49:28+00:00",
       "schedule_phase_seconds": 20968
     },
     {
@@ -540,7 +555,7 @@
     },
     {
       "id": "d16e70f789387258e7baf6d59226",
-      "next_run": "2026-12-12T17:45:15+00:00",
+      "next_run": "2026-12-13T05:45:15+00:00",
       "schedule_phase_seconds": 20715
     },
     {
@@ -555,7 +570,7 @@
     },
     {
       "id": "4401a5b18d5dd07acc8ee80b9a65",
-      "next_run": "2026-12-12T17:41:03+00:00",
+      "next_run": "2026-12-13T05:41:03+00:00",
       "schedule_phase_seconds": 20463
     },
     {
@@ -625,7 +640,7 @@
     },
     {
       "id": "db5c13189d63d70687632e3589ae",
-      "next_run": "2026-12-12T17:36:50+00:00",
+      "next_run": "2026-12-13T05:36:50+00:00",
       "schedule_phase_seconds": 20210
     },
     {
@@ -906,8 +921,8 @@
   ],
   "recoveries": [],
   "cooldowns": [],
-  "elapsed_seconds": 180.846,
+  "elapsed_seconds": 301.707,
   "input_db_unchanged": true,
-  "input_sha256": "b7ee3ac4bcdc5eb9d6de54c846b4e702cfd9d08c7671f35f071696a8a42e4486",
-  "shadow_sha256": "e3d594f9d88f4096bdf5676d4cbee9dba260b3c93cc28a5f69a9c3e798537164"
+  "input_sha256": "f44787466e4c8578f4ec0ac4c11f3c6348e8694dd01e5a96e19cebd8dee556df",
+  "shadow_sha256": "19a9ee4cd4da92743e0185e65aa8395d8c9006d7abb979d8c5f31a1c0d2e1381"
 }
